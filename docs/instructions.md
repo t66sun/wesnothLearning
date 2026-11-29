@@ -9,6 +9,8 @@ See the [architecture](architecture.md) for runtime contracts and parameters, an
 Current lite combat/teacher profile is `probabilistic_combat_v6`, RNG `splitmix64-rejection-v1`. Rebuild the matching extension. Resume expected_damage_v1/v2 and probabilistic_combat_v1/v2/v3/v4/v5 runs with their original source/build; never relabel frozen data, snapshots or checkpoints. Old weights require the existing explicit initialization/reset-optimizer route and new-rule acceptance.
 
 The current compiled package can be provisioned from the immutable prior captures using the recipe in [`verification/weapon_filters_20261103/REPORT.md`](https://github.com/t66sun/wesnothLearning/blob/83266766dc5fbcc3121ccc58262d910a52dfe01a/verification/weapon_filters_20261103/REPORT.md); use a new output directory and keep old packages unchanged.
+For a saved Lite duel, run `python -m learning.endgame_score tests/v5/endgame_example.json.gz`. The example emits `{"position_id":"example","scorer_version":"material-leader-v1","p_win_side1":0.53565367}`. Input JSON (optionally gzip-compressed) contains a position ID and a full Lite snapshot under `snapshot`. Its `game.current` is the one-based side to move.
+
 ## 1. Determine the task first
 
 Read the root `AGENTS.md` first, then read the matching chapter below:
