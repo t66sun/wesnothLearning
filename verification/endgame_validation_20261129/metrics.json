@@ -1,0 +1,350 @@
+{
+  "positions_estimated": 24,
+  "spearman": 0.860990329693712,
+  "stratified_95": [
+    0.7108057085060272,
+    0.9286470379540965
+  ],
+  "mae": 0.018833059583333336,
+  "bootstrap_seed": 386,
+  "bootstrap_replicates": 10000,
+  "undefined_replicates": 0,
+  "positions": [
+    {
+      "position_id": "hamlets-01",
+      "map": "hamlets",
+      "predicted": 0.9998749,
+      "wins1": 32,
+      "wins2": 0,
+      "unresolved": 0,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "position_id": "hamlets-02",
+      "map": "hamlets",
+      "predicted": 0.9977761,
+      "wins1": 32,
+      "wins2": 0,
+      "unresolved": 0,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "position_id": "hamlets-03",
+      "map": "hamlets",
+      "predicted": 0.00064597,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "hamlets-04",
+      "map": "hamlets",
+      "predicted": 0.27077882,
+      "wins1": 5,
+      "wins2": 27,
+      "unresolved": 0,
+      "decisive_rate1": 0.15625,
+      "decisive_rate2": 0.84375,
+      "all_starts_range1": [
+        0.15625,
+        0.15625
+      ]
+    },
+    {
+      "position_id": "hamlets-05",
+      "map": "hamlets",
+      "predicted": 4.754e-05,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "hamlets-06",
+      "map": "hamlets",
+      "predicted": 0.99989589,
+      "wins1": 32,
+      "wins2": 0,
+      "unresolved": 0,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "position_id": "hamlets-07",
+      "map": "hamlets",
+      "predicted": 0.00183717,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "hamlets-08",
+      "map": "hamlets",
+      "predicted": 0.64159688,
+      "wins1": 15,
+      "wins2": 17,
+      "unresolved": 0,
+      "decisive_rate1": 0.46875,
+      "decisive_rate2": 0.53125,
+      "all_starts_range1": [
+        0.46875,
+        0.46875
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-01",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.000357,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-02",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.99916124,
+      "wins1": 32,
+      "wins2": 0,
+      "unresolved": 0,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-03",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.86430252,
+      "wins1": 26,
+      "wins2": 6,
+      "unresolved": 0,
+      "decisive_rate1": 0.8125,
+      "decisive_rate2": 0.1875,
+      "all_starts_range1": [
+        0.8125,
+        0.8125
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-04",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.05311532,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-05",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.02315589,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-06",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.99449985,
+      "wins1": 32,
+      "wins2": 0,
+      "unresolved": 0,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-07",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.00952084,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "caves_of_the_basilisk-08",
+      "map": "caves_of_the_basilisk",
+      "predicted": 0.98696827,
+      "wins1": 31,
+      "wins2": 0,
+      "unresolved": 1,
+      "decisive_rate1": 1.0,
+      "decisive_rate2": 0.0,
+      "all_starts_range1": [
+        0.96875,
+        1.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-01",
+      "map": "ruined_passage",
+      "predicted": 0.00080789,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-02",
+      "map": "ruined_passage",
+      "predicted": 4.867e-05,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-03",
+      "map": "ruined_passage",
+      "predicted": 0.0010861,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-04",
+      "map": "ruined_passage",
+      "predicted": 8.49e-06,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-05",
+      "map": "ruined_passage",
+      "predicted": 5.74e-06,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-06",
+      "map": "ruined_passage",
+      "predicted": 1.51e-06,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-07",
+      "map": "ruined_passage",
+      "predicted": 0.00030462,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "position_id": "ruined_passage-08",
+      "map": "ruined_passage",
+      "predicted": 4.871e-05,
+      "wins1": 0,
+      "wins2": 32,
+      "unresolved": 0,
+      "decisive_rate1": 0.0,
+      "decisive_rate2": 1.0,
+      "all_starts_range1": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
