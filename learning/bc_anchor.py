@@ -101,9 +101,9 @@ def restore_anchor(runner, loaded, *, branch=False):
         raise ValueError('frozen BC anchor identity is missing from PPO checkpoint')
 
 
-def ensure_anchor(runner):
+def ensure_anchor(runner, *, opponent=False):
     """Pin last_bc once at the PPO boundary; never consult latest or selected."""
-    if target_mode(runner.config) != 'frozen_bc_kl':
+    if not opponent and target_mode(runner.config) != 'frozen_bc_kl':
         return None
     identity = runner.state.get('frozen_bc_anchor')
     if identity:

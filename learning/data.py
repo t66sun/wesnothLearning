@@ -155,7 +155,7 @@ def validate_record(r, format_name=None):
             raise ValueError('label does not exactly match executed action intent')
 
 
-def write_shard(path, game_id, records, result, bootstraps=None, provenance=None):
+def write_shard(path, game_id, records, result, bootstraps=None, provenance=None, *, paired_rank=None):
     from .rewards import row_transition
     from .tasks import LEGACY_TASK, TASK_ID, is_truncated as task_truncated
     path = Path(path)
@@ -197,6 +197,10 @@ def write_shard(path, game_id, records, result, bootstraps=None, provenance=None
             nonlocal written, raw_count
             for index,r in enumerate(records):
                 r = dict(provenance or {}, **r)
+                if paired_rank and (r['side'],r['decision']) == (paired_rank['side'],paired_rank['decision']):
+                    if r['choice']!=paired_rank['chosen'] or r.get('source')!='policy':
+                        raise ValueError('paired rank label differs from the on-policy action')
+                    r['paired_rank']=paired_rank
                 family=r.get('game_family', game_id)
                 truncated=is_truncated(r['side'])
                 bootstrap=bootstraps.get(str(r['side']),{}) if truncated else {}
