@@ -1,5 +1,5 @@
 """Recount the paired turn-4, turn-8 and endgame forecast experiment."""
-from collections import Counter, defaultdict
+from collections import defaultdict
 import json
 from pathlib import Path
 import sys
@@ -59,14 +59,16 @@ def summarize(rows, buckets):
     summary = metrics(rows)
     distances = [d for r in rows for d in r["distances"]]
     valid = [r for r in rows if r["hit_rate"] is not None]
+    sources_per_bin = {b: sum(any(distance_bin(d) == b for d in row["distances"])
+                              for row in rows) for b in BINS}
     summary.update(decided=len(distances), unresolved=sum(r["unresolved"] for r in rows),
                    side1_wins=sum(r["wins1"] for r in rows), side2_wins=sum(r["wins2"] for r in rows),
                    hit_rate=float(np.mean([r["hit_rate"] for r in valid])),
                    always_side2=float(np.mean([r["decisive_rate2"] for r in valid])),
                    remaining_quartiles=np.percentile(distances, [25, 50, 75]).tolist(),
-                   distance_bins={k: dict(decided=len(v), hit_rate=sum(h for h,_ in v)/len(v),
+                   distance_bins={k: dict(decided=len(v), sources=sources_per_bin[k], hit_rate=sum(h for h,_ in v)/len(v),
                                           always_side2=sum(s for _,s in v)/len(v)) if v else
-                                       dict(decided=0, hit_rate=None, always_side2=None)
+                                       dict(decided=0, sources=0, hit_rate=None, always_side2=None)
                                   for k,v in buckets.items()})
     return summary
 
