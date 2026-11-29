@@ -177,6 +177,8 @@ BC 模仿验证在 64 行推理块之间共享本次调用的历史缓存；无�
 4. **Validation** 每 10 个版本对比教师，使用完整座位轮转。普通面板明确预算单挑 6、FFA 12、团队 24 局：各赛制三个不同场景，团队包含两种队友上下文。连续面板按 block 数推进，遍历完整验证阵容。晋升面板（版本号 %100）需 12 block、≥12 个不同族，当候选可能刷新本方法或全局最佳时，才用同一批 block 与冠军对局。配置拒绝不足以满足场景下限的预算，以及超过冻结设计容量的下限。[Ubuntu 预算与阵容证据](https://github.com/t66sun/wesnothLearning/blob/83266766dc5fbcc3121ccc58262d910a52dfe01a/verification/trend_budget_20261106/REPORT.md)
 5. **Selection** 至多用已记录的可比面板从最新完整候选中提名一个对抗 `best.pt`；最终评估在触碰 holdout 地图之前冻结 `selected.pt`，并报告 30 block、≥12 个不同族。
 
+标准单挑 PPO 的训练对局中，Arena2 占 50%。在三张留出的合成 Lite 地图上，每个模型训练 1,080 局时，20% Arena2 配方比标准 PPO 低 1.42 个百分点（配对 95% 区间 −8.15 至 +5.37）。在相同预算上限下，最终权重低 5.86 个百分点（−13.15 至 +1.48），20% 组完成的训练对局少 18.7%。[地图覆盖实验](../verification/ppo_map_final_20261129/REPORT.md)
+
 归档学习方状态 BC 配方每 64 个目标中使用 16 个匹配的学习方状态，监督信号为 Astra 的招募和移动标签，价值头冻结。1,260 局 Lite 单挑中，该配方比同工作量的教师状态 BC 低 4.01 个百分点，比起始 v38 低 0.49 个百分点。两条交叉配对 95% 区间均含零。该配方未达到棋力门槛，仍属实验配方。[正式得分与原始证据](../verification/duel_learner_state_acceptance_20261115/REPORT.md)
 
 PPO 复习有两个明确目标，在新运行的 `config.ppo_aux_target` 中冻结。`historical_action`（默认，旧配置缺少该字段时同样使用）对合格历史动作做交叉熵；`frozen_bc_kl` 只使用合格 policy/train 复习状态，在同一保留合法候选集上计算 `bc_aux * KL(stop_gradient(pi_BC) || pi_current)`。两种模式均保留评测 control 实现/标签哈希排除、场景分区、采样配额和等权窗口/微批次权重。仅将 Astra 标签的 source 改为 policy 不会使其合格。两个模型分别用自己的权重和缓存重放完整原始历史；锚点无梯度，其 value head 不提供蒸馏目标。系数仍来自既有逐批冻结的 `pending_train.reward_config.bc_aux`（默认 0.1），本模式不附带调参。

@@ -1,0 +1,542 @@
+{
+  "games": 1440,
+  "pooled": {
+    "cover-stock": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.01419753086419753,
+      "per_seed": [
+        -0.046296296296296294,
+        0.03333333333333333,
+        -0.029629629629629627
+      ],
+      "interval95": [
+        -0.08148148148148147,
+        0.053703703703703705
+      ]
+    },
+    "cover-083": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.025308641975308643,
+      "per_seed": [
+        -0.04259259259259259,
+        -0.011111111111111113,
+        -0.022222222222222223
+      ],
+      "interval95": [
+        -0.09135802469135802,
+        0.04259259259259259
+      ]
+    },
+    "cover-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.0012345679012345677,
+      "per_seed": [
+        -0.018518518518518517,
+        0.012962962962962963,
+        0.0018518518518518521
+      ],
+      "interval95": [
+        -0.07160493827160494,
+        0.07037037037037036
+      ]
+    },
+    "stock-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": 0.012962962962962963,
+      "per_seed": [
+        0.02777777777777778,
+        -0.020370370370370372,
+        0.03148148148148148
+      ],
+      "interval95": [
+        -0.05864197530864197,
+        0.08209876543209876
+      ]
+    },
+    "083-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": 0.024074074074074074,
+      "per_seed": [
+        0.024074074074074074,
+        0.024074074074074074,
+        0.024074074074074074
+      ],
+      "interval95": [
+        -0.05925925925925926,
+        0.10740740740740741
+      ]
+    }
+  },
+  "by_map": {
+    "reserve_fords": {
+      "cover-stock": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_fords": 30
+        },
+        "point": 0.029629629629629634,
+        "per_seed": [
+          0.06111111111111111,
+          0.1,
+          -0.07222222222222222
+        ],
+        "interval95": [
+          -0.09259259259259259,
+          0.15185185185185185
+        ]
+      },
+      "cover-083": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_fords": 30
+        },
+        "point": 0.009259259259259259,
+        "per_seed": [
+          0.027777777777777776,
+          0.044444444444444446,
+          -0.044444444444444446
+        ],
+        "interval95": [
+          -0.1,
+          0.12777777777777777
+        ]
+      },
+      "cover-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_fords": 30
+        },
+        "point": 0.09259259259259259,
+        "per_seed": [
+          0.1111111111111111,
+          0.12777777777777777,
+          0.03888888888888889
+        ],
+        "interval95": [
+          -0.03148148148148148,
+          0.21851851851851853
+        ]
+      },
+      "stock-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_fords": 30
+        },
+        "point": 0.06296296296296296,
+        "per_seed": [
+          0.049999999999999996,
+          0.027777777777777776,
+          0.1111111111111111
+        ],
+        "interval95": [
+          -0.05555555555555555,
+          0.18333333333333332
+        ]
+      },
+      "083-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_fords": 30
+        },
+        "point": 0.08333333333333333,
+        "per_seed": [
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "interval95": [
+          -0.06666666666666667,
+          0.23888888888888887
+        ]
+      }
+    },
+    "reserve_hills": {
+      "cover-stock": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_hills": 30
+        },
+        "point": -0.0425925925925926,
+        "per_seed": [
+          -0.08888888888888889,
+          -0.07222222222222223,
+          0.03333333333333333
+        ],
+        "interval95": [
+          -0.14629629629629629,
+          0.07592592592592592
+        ]
+      },
+      "cover-083": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_hills": 30
+        },
+        "point": -0.044444444444444446,
+        "per_seed": [
+          -0.08888888888888889,
+          -0.08888888888888889,
+          0.044444444444444446
+        ],
+        "interval95": [
+          -0.1814814814814815,
+          0.08703703703703704
+        ]
+      },
+      "cover-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_hills": 30
+        },
+        "point": -0.06666666666666667,
+        "per_seed": [
+          -0.1111111111111111,
+          -0.1111111111111111,
+          0.02222222222222222
+        ],
+        "interval95": [
+          -0.2111111111111111,
+          0.08703703703703704
+        ]
+      },
+      "stock-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_hills": 30
+        },
+        "point": -0.024074074074074074,
+        "per_seed": [
+          -0.02222222222222222,
+          -0.03888888888888889,
+          -0.011111111111111112
+        ],
+        "interval95": [
+          -0.14444444444444443,
+          0.09444444444444444
+        ]
+      },
+      "083-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_hills": 30
+        },
+        "point": -0.022222222222222223,
+        "per_seed": [
+          -0.022222222222222223,
+          -0.022222222222222223,
+          -0.022222222222222223
+        ],
+        "interval95": [
+          -0.18888888888888888,
+          0.1388888888888889
+        ]
+      }
+    },
+    "reserve_woods": {
+      "cover-stock": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_woods": 30
+        },
+        "point": -0.029629629629629627,
+        "per_seed": [
+          -0.1111111111111111,
+          0.07222222222222222,
+          -0.049999999999999996
+        ],
+        "interval95": [
+          -0.1648148148148148,
+          0.10740740740740741
+        ]
+      },
+      "cover-083": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_woods": 30
+        },
+        "point": -0.040740740740740744,
+        "per_seed": [
+          -0.06666666666666667,
+          0.011111111111111105,
+          -0.06666666666666667
+        ],
+        "interval95": [
+          -0.17222222222222222,
+          0.08518518518518518
+        ]
+      },
+      "cover-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_woods": 30
+        },
+        "point": -0.029629629629629627,
+        "per_seed": [
+          -0.05555555555555555,
+          0.022222222222222223,
+          -0.05555555555555555
+        ],
+        "interval95": [
+          -0.15,
+          0.09444444444444444
+        ]
+      },
+      "stock-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_woods": 30
+        },
+        "point": 8.673617379884035e-19,
+        "per_seed": [
+          0.05555555555555556,
+          -0.05,
+          -0.005555555555555554
+        ],
+        "interval95": [
+          -0.11851851851851851,
+          0.12592592592592594
+        ]
+      },
+      "083-v38": {
+        "status": "paired",
+        "exact_slots": 60,
+        "paired_blocks": {
+          "reserve_woods": 30
+        },
+        "point": 0.011111111111111112,
+        "per_seed": [
+          0.011111111111111112,
+          0.011111111111111112,
+          0.011111111111111112
+        ],
+        "interval95": [
+          -0.1111111111111111,
+          0.14444444444444443
+        ]
+      }
+    }
+  },
+  "counts": {
+    "reserve_fords/083": {
+      "draw": 9,
+      "caps": 9,
+      "points": 75,
+      "win": 22,
+      "loss": 29
+    },
+    "reserve_fords/cover-202611271": {
+      "win": 25,
+      "caps": 5,
+      "points": 80,
+      "loss": 30,
+      "draw": 5
+    },
+    "reserve_fords/cover-202611272": {
+      "loss": 27,
+      "caps": 8,
+      "points": 83,
+      "win": 25,
+      "draw": 8
+    },
+    "reserve_fords/cover-202611273": {
+      "draw": 13,
+      "caps": 13,
+      "points": 67,
+      "loss": 29,
+      "win": 18
+    },
+    "reserve_fords/stock-202611271": {
+      "loss": 33,
+      "caps": 6,
+      "points": 69,
+      "draw": 6,
+      "win": 21
+    },
+    "reserve_fords/stock-202611272": {
+      "loss": 33,
+      "caps": 8,
+      "points": 65,
+      "win": 19,
+      "draw": 8
+    },
+    "reserve_fords/stock-202611273": {
+      "loss": 28,
+      "caps": 8,
+      "points": 80,
+      "win": 24,
+      "draw": 8
+    },
+    "reserve_fords/v38": {
+      "loss": 32,
+      "caps": 12,
+      "points": 60,
+      "draw": 12,
+      "win": 16
+    },
+    "reserve_hills/083": {
+      "draw": 4,
+      "caps": 4,
+      "points": 85,
+      "loss": 29,
+      "win": 27
+    },
+    "reserve_hills/cover-202611271": {
+      "loss": 37,
+      "caps": 0,
+      "points": 69,
+      "win": 23
+    },
+    "reserve_hills/cover-202611272": {
+      "win": 22,
+      "caps": 3,
+      "points": 69,
+      "draw": 3,
+      "loss": 35
+    },
+    "reserve_hills/cover-202611273": {
+      "win": 30,
+      "caps": 3,
+      "points": 93,
+      "loss": 27,
+      "draw": 3
+    },
+    "reserve_hills/stock-202611271": {
+      "win": 27,
+      "caps": 4,
+      "points": 85,
+      "loss": 29,
+      "draw": 4
+    },
+    "reserve_hills/stock-202611272": {
+      "loss": 30,
+      "caps": 4,
+      "points": 82,
+      "win": 26,
+      "draw": 4
+    },
+    "reserve_hills/stock-202611273": {
+      "win": 28,
+      "caps": 3,
+      "points": 87,
+      "loss": 29,
+      "draw": 3
+    },
+    "reserve_hills/v38": {
+      "loss": 29,
+      "caps": 2,
+      "points": 89,
+      "win": 29,
+      "draw": 2
+    },
+    "reserve_woods/083": {
+      "win": 19,
+      "caps": 6,
+      "points": 63,
+      "loss": 35,
+      "draw": 6
+    },
+    "reserve_woods/cover-202611271": {
+      "win": 15,
+      "caps": 6,
+      "points": 51,
+      "loss": 39,
+      "draw": 6
+    },
+    "reserve_woods/cover-202611272": {
+      "draw": 8,
+      "caps": 8,
+      "points": 65,
+      "win": 19,
+      "loss": 33
+    },
+    "reserve_woods/cover-202611273": {
+      "loss": 39,
+      "caps": 6,
+      "points": 51,
+      "draw": 6,
+      "win": 15
+    },
+    "reserve_woods/stock-202611271": {
+      "win": 22,
+      "caps": 5,
+      "points": 71,
+      "loss": 33,
+      "draw": 5
+    },
+    "reserve_woods/stock-202611272": {
+      "draw": 4,
+      "caps": 4,
+      "points": 52,
+      "win": 16,
+      "loss": 40
+    },
+    "reserve_woods/stock-202611273": {
+      "win": 18,
+      "caps": 6,
+      "points": 60,
+      "loss": 36,
+      "draw": 6
+    },
+    "reserve_woods/v38": {
+      "win": 19,
+      "caps": 4,
+      "points": 61,
+      "loss": 37,
+      "draw": 4
+    }
+  },
+  "role_scores": {
+    "083": 0.412962962962963,
+    "cover-202611271": 0.37037037037037035,
+    "cover-202611272": 0.40185185185185185,
+    "cover-202611273": 0.3907407407407407,
+    "stock-202611271": 0.4166666666666667,
+    "stock-202611272": 0.3685185185185185,
+    "stock-202611273": 0.4203703703703704,
+    "v38": 0.3888888888888889
+  }
+}
