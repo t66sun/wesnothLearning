@@ -1,0 +1,56 @@
+{
+  "cover-202611271": {
+    "settled_games": 1160,
+    "last_version": 183,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1054
+  },
+  "stock-202611271": {
+    "settled_games": 1400,
+    "last_version": 213,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1180
+  },
+  "stock-202611272": {
+    "settled_games": 1400,
+    "last_version": 213,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1192
+  },
+  "cover-202611272": {
+    "settled_games": 1144,
+    "last_version": 181,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1059
+  },
+  "cover-202611273": {
+    "settled_games": 1112,
+    "last_version": 177,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1041
+  },
+  "stock-202611273": {
+    "settled_games": 1400,
+    "last_version": 213,
+    "stage": "ppo_complete",
+    "error": null,
+    "pending_train": false,
+    "pending_validation": false,
+    "complete_steps": 1215
+  }
+}

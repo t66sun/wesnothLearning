@@ -1,0 +1,105 @@
+{
+  "archive_sha256": "da83993776aa9b6fbcceae062b8f2b5c85d0ac42274544facc5807af044d67de",
+  "score_games": 1440,
+  "map_role_cells": 24,
+  "paired_intervals": 20,
+  "training_games_in_matched_prefix": 6480,
+  "common_games": 1080,
+  "gains": {
+    "cover-stock": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.01419753086419753,
+      "per_seed": [
+        -0.046296296296296294,
+        0.03333333333333333,
+        -0.029629629629629627
+      ],
+      "interval95": [
+        -0.08148148148148147,
+        0.053703703703703705
+      ]
+    },
+    "cover-083": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.025308641975308643,
+      "per_seed": [
+        -0.04259259259259259,
+        -0.011111111111111113,
+        -0.022222222222222223
+      ],
+      "interval95": [
+        -0.09135802469135802,
+        0.04259259259259259
+      ]
+    },
+    "cover-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": -0.0012345679012345677,
+      "per_seed": [
+        -0.018518518518518517,
+        0.012962962962962963,
+        0.0018518518518518521
+      ],
+      "interval95": [
+        -0.07160493827160494,
+        0.07037037037037036
+      ]
+    },
+    "stock-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": 0.012962962962962963,
+      "per_seed": [
+        0.02777777777777778,
+        -0.020370370370370372,
+        0.03148148148148148
+      ],
+      "interval95": [
+        -0.05864197530864197,
+        0.08209876543209876
+      ]
+    },
+    "083-v38": {
+      "status": "paired",
+      "exact_slots": 180,
+      "paired_blocks": {
+        "reserve_fords": 30,
+        "reserve_hills": 30,
+        "reserve_woods": 30
+      },
+      "point": 0.024074074074074074,
+      "per_seed": [
+        0.024074074074074074,
+        0.024074074074074074,
+        0.024074074074074074
+      ],
+      "interval95": [
+        -0.05925925925925926,
+        0.10740740740740741
+      ]
+    }
+  }
+}
