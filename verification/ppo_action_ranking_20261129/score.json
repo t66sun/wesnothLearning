@@ -1,0 +1,203 @@
+{
+  "census": {
+    "lambda-0.95-202611082": {
+      "games": 19,
+      "probes": 376,
+      "signals": 44,
+      "games_with_signal": 16,
+      "selected": 8,
+      "improved": 0,
+      "declined": 2,
+      "tied": 6
+    },
+    "lambda-0.95-202611083": {
+      "games": 19,
+      "probes": 396,
+      "signals": 41,
+      "games_with_signal": 19,
+      "selected": 8,
+      "improved": 1,
+      "declined": 0,
+      "tied": 7
+    },
+    "lambda-0.95-202611081": {
+      "games": 17,
+      "probes": 348,
+      "signals": 49,
+      "games_with_signal": 17,
+      "selected": 8,
+      "improved": 1,
+      "declined": 0,
+      "tied": 7
+    }
+  },
+  "control_triples": 28,
+  "games": {
+    "fallenstar_lake-lambda-0.95-202611081-24-1": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "the_freelands-lambda-0.95-202611081-16-1": {
+      "role": "lambda-0.95-202611081",
+      "first": 3,
+      "second": 3,
+      "delta": 0
+    },
+    "the_freelands-lambda-0.95-202611081-16-2": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611081-16-1": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 1,
+      "delta": 1
+    },
+    "weldyn_channel-lambda-0.95-202611081-16-2": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611081-24-2": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611081-24-2": {
+      "role": "lambda-0.95-202611081",
+      "first": 3,
+      "second": 3,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611081-0-1": {
+      "role": "lambda-0.95-202611081",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "the_freelands-lambda-0.95-202611082-8-2": {
+      "role": "lambda-0.95-202611082",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611082-0-2": {
+      "role": "lambda-0.95-202611082",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611082-24-1": {
+      "role": "lambda-0.95-202611082",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611082-16-2": {
+      "role": "lambda-0.95-202611082",
+      "first": 1,
+      "second": 1,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611082-0-1": {
+      "role": "lambda-0.95-202611082",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611082-16-1": {
+      "role": "lambda-0.95-202611082",
+      "first": 1,
+      "second": 0,
+      "delta": -1
+    },
+    "fallenstar_lake-lambda-0.95-202611082-24-2": {
+      "role": "lambda-0.95-202611082",
+      "first": 1,
+      "second": 1,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611082-0-1": {
+      "role": "lambda-0.95-202611082",
+      "first": 3,
+      "second": 1,
+      "delta": -2
+    },
+    "the_freelands-lambda-0.95-202611083-16-2": {
+      "role": "lambda-0.95-202611083",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611083-16-2": {
+      "role": "lambda-0.95-202611083",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "the_freelands-lambda-0.95-202611083-24-2": {
+      "role": "lambda-0.95-202611083",
+      "first": 3,
+      "second": 3,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611083-8-2": {
+      "role": "lambda-0.95-202611083",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611083-8-1": {
+      "role": "lambda-0.95-202611083",
+      "first": 1,
+      "second": 1,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611083-16-1": {
+      "role": "lambda-0.95-202611083",
+      "first": 0,
+      "second": 0,
+      "delta": 0
+    },
+    "fallenstar_lake-lambda-0.95-202611083-8-1": {
+      "role": "lambda-0.95-202611083",
+      "first": 1,
+      "second": 1,
+      "delta": 0
+    },
+    "weldyn_channel-lambda-0.95-202611083-0-1": {
+      "role": "lambda-0.95-202611083",
+      "first": 0,
+      "second": 3,
+      "delta": 3
+    }
+  },
+  "wall_seconds": 397.74667739868164,
+  "launch_sha256": "b7a3e6bd8831f1186b736177990dcd021fa485856c9ad9dea88c8bdbe31905f6",
+  "per_history": {
+    "lambda-0.95-202611081": 0.041666666666666664,
+    "lambda-0.95-202611082": -0.125,
+    "lambda-0.95-202611083": 0.125
+  },
+  "conditional": {
+    "point": 0.013888888888888888,
+    "interval95": [
+      -0.06944444444444445,
+      0.125
+    ]
+  },
+  "nominate": false,
+  "cohort": {
+    "point": 0.0196969696969697,
+    "interval95": [
+      -0.06060606060606061,
+      0.125
+    ]
+  }
+}
