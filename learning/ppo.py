@@ -76,11 +76,10 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
     device = next(model.parameters()).device
     adv, ret = advantages(records, shaping_weight=shaping_weight)
     if paired_duel:
-        from .tasks import TASK_ID, value_target
-        if model.format_name!='duel' or any(r.get('task_id')!=TASK_ID for r in records):
-            raise ValueError('paired duel PPO requires official duel trajectories')
-        ret=[.5*(target+value_target(row)) if row.get('value_valid') and not row.get('truncated')
-             else target for row,target in zip(records,ret,strict=True)]
+        from .duel_ppo import critic_targets
+        if model.format_name!='duel':
+            raise ValueError('paired duel PPO requires a duel model')
+        ret=critic_targets(records,ret)
     adv = torch.tensor(adv, dtype=torch.float32, device=device)
     ret = torch.tensor(ret, dtype=torch.float32, device=device)
     groups = {model.format_name: list(range(len(records)))}

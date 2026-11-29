@@ -25,7 +25,7 @@ from .train import checkpoint, restore_rng, train, imitation_quality
 from .updates import rollout_identity
 from .selection import validate_frozen_selection
 from .bc_anchor import ensure_anchor, restore_anchor, target_mode
-from .duel_ppo import active as paired_duel, configure_rollouts
+from .duel_ppo import active as paired_duel, configure_rollouts, update_settings
 from .rewards import RewardConfig
 from .tasks import TASK_ID, TASK_TURNS, LEGACY_TASK, reward_config, validate_run
 
@@ -431,14 +431,15 @@ class FormatExperiment:
             self.state['pending_train']['cursor']=cursor
             if cursor['updates']%50==0: self.save()
         frozen=pending.get('reward_config',self.controller.freeze())
-        if method=='ppo':
-            for group in self.optimizer.param_groups: group['lr']=5e-5 if paired_duel(self.config,self.fmt) else 1e-4
         use_pairs=method=='ppo' and paired_duel(self.config,self.fmt)
+        lr,entropy,bc_aux=update_settings(use_pairs,frozen,target_mode(self.config))
+        if method=='ppo':
+            for group in self.optimizer.param_groups: group['lr']=lr
         control=self.identity() if method=='ppo' else {}
         rehearsal_exclude=dict(impl=control.get('teacher'),sha256=control.get('teacher_source_sha256')) if method=='ppo' else None
         metrics=train(self.model,self.optimizer,rows,method,epochs=self.config['epochs'],minibatch=self.config['minibatch'],
             deadline=self.update_deadline(),progress=pending['cursor'],on_step=progress,bc_records=bc,
-            entropy=frozen['entropy']*(.2 if use_pairs else 1.),bc_aux=frozen['bc_aux']*(.5 if use_pairs else 1.),
+            entropy=entropy,bc_aux=bc_aux,
             plan_seed=int(self.config['seed']),paired_duel=use_pairs,
             rehearsal_exclude=rehearsal_exclude,allow_policy_rehearsal=method=='ppo',
             ppo_aux_target=target_mode(self.config),bc_anchor=anchor)
@@ -644,7 +645,7 @@ class FormatExperiment:
                     index,self.config['seed'],self.update_deadline(),self.exe,self.config['rollout_games'],current=current,formats=[self.fmt])
                 if paired_duel(self.config,self.fmt):
                     opponent=None
-                    if self.state['effective'] and (self.directory/'last_bc.pt').is_file():
+                    if self.state.get('frozen_bc_anchor') or (self.state['effective'] and (self.directory/'last_bc.pt').is_file()):
                         anchor=ensure_anchor(self,opponent=True)
                         if not hasattr(self,'_bc_opponent'):
                             self._bc_opponent=self.ensure_export(anchor,'paired-bc','PairedBC',mode='greedy')

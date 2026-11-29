@@ -3,10 +3,23 @@ import unittest
 
 import torch
 
-from learning.duel_ppo import active, alternative, configure_rollouts, preference, rank_loss
+from learning.duel_ppo import active, alternative, configure_rollouts, critic_targets, preference, rank_loss, update_settings
+from learning.tasks import TASK_ID
 
 
 class DuelPairedPPO(unittest.TestCase):
+    def test_paired_scales_only_historical_imitation(self):
+        frozen = dict(entropy=.01, bc_aux=.1)
+        self.assertEqual(update_settings(False, frozen, 'historical_action'), (1e-4, .01, .1))
+        self.assertEqual(update_settings(True, frozen, 'historical_action'), (5e-5, .002, .05))
+        self.assertEqual(update_settings(True, frozen, 'frozen_bc_kl'), (5e-5, .002, .1))
+
+    def test_critic_blends_only_complete_scored_returns(self):
+        won = dict(task_id=TASK_ID, schema=6, terminal_reward=1., value_valid=True,
+                   reward_raw=dict(economy=1., control=0.), reward_config=dict(economy=.1, control=.1))
+        rows = [won, dict(won, truncated=True), dict(won, value_valid=False)]
+        self.assertEqual(critic_targets(rows, [.1, .2, .3]), [.5, .2, .3])
+
     def test_rollout_budget_and_format(self):
         config = dict(engine='lite', duel_ppo_recipe='paired')
         self.assertTrue(active(config, 'duel'))
