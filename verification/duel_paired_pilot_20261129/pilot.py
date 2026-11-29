@@ -30,7 +30,8 @@ def train(arm):
     name = RUN / arm
     batches = {'stock': 10, 'paired': 8}[arm]
     cfg = read_json(PARENT / 'manifest.json')['config'] | dict(seed=SEED, workers=8, phase='bc',
-              rollout_games=8, branch_reset_optimizer=True, duel_ppo_recipe=arm, hours=1,
+              rollout_games=8, branch_reset_optimizer=True, branch_weights_only=False, branch_checkpoint='latest',
+              branch_restart_bc=False, duel_ppo_recipe=arm, hours=1,
               gae_lambda=.95, reward_mode='fixed', trainer_threads=1)
     initial = Experiment(name, config=cfg, branch_from=PARENT)
     assert initial.run()['status'] == 'stage_complete'
