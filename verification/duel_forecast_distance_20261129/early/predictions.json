@@ -1,0 +1,242 @@
+[
+  {
+    "position_id": "hamlets-01-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.5409793
+  },
+  {
+    "position_id": "hamlets-02-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.5124974
+  },
+  {
+    "position_id": "hamlets-03-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.58661758
+  },
+  {
+    "position_id": "hamlets-04-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.43255642
+  },
+  {
+    "position_id": "hamlets-05-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.48928735
+  },
+  {
+    "position_id": "hamlets-06-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.58661758
+  },
+  {
+    "position_id": "hamlets-07-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.61909631
+  },
+  {
+    "position_id": "hamlets-08-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.50714237
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.40474942
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.55865723
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.57269546
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.52676012
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.56041763
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.56182485
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.4875026
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.45724751
+  },
+  {
+    "position_id": "ruined_passage-01-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.53387659
+  },
+  {
+    "position_id": "ruined_passage-02-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.37754067
+  },
+  {
+    "position_id": "ruined_passage-03-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.52854037
+  },
+  {
+    "position_id": "ruined_passage-04-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.46790135
+  },
+  {
+    "position_id": "ruined_passage-05-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.56041763
+  },
+  {
+    "position_id": "ruined_passage-06-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.37251825
+  },
+  {
+    "position_id": "ruined_passage-07-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.55513206
+  },
+  {
+    "position_id": "ruined_passage-08-t04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.46257015
+  },
+  {
+    "position_id": "hamlets-01-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.42616162
+  },
+  {
+    "position_id": "hamlets-02-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.5278989
+  },
+  {
+    "position_id": "hamlets-03-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.69609858
+  },
+  {
+    "position_id": "hamlets-04-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.29661754
+  },
+  {
+    "position_id": "hamlets-05-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.28508926
+  },
+  {
+    "position_id": "hamlets-06-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.57303112
+  },
+  {
+    "position_id": "hamlets-07-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.3200397
+  },
+  {
+    "position_id": "hamlets-08-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.50664128
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.34953964
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.56001851
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.44869485
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.48043356
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.26960949
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.56301294
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.24199913
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.47242859
+  },
+  {
+    "position_id": "ruined_passage-01-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.77470131
+  },
+  {
+    "position_id": "ruined_passage-02-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.17915951
+  },
+  {
+    "position_id": "ruined_passage-03-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.46196933
+  },
+  {
+    "position_id": "ruined_passage-04-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.16262652
+  },
+  {
+    "position_id": "ruined_passage-05-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.39713263
+  },
+  {
+    "position_id": "ruined_passage-06-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.22986719
+  },
+  {
+    "position_id": "ruined_passage-07-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.44141364
+  },
+  {
+    "position_id": "ruined_passage-08-t08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.23451146
+  }
+]
