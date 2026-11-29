@@ -177,6 +177,10 @@ Stages run in order: `calibration` → `bc` → `ppo` → `final`.
 4. **Validation** runs every 10 versions against the teacher, using full seat rotations. Ordinary panels explicitly budget duel 6, FFA 12 and team 24 games: three distinct scenarios per format, both teammate contexts included. Consecutive panels advance by their block count through the full validation roster. A promotion panel (version %100) needs 12 blocks with ≥12 distinct families and schedules a matching champion panel when the candidate can improve a method or overall record. Configuration rejects budgets below the declared floor and floors beyond the frozen design capacity. [Ubuntu budget and roster evidence](https://github.com/t66sun/wesnothLearning/blob/83266766dc5fbcc3121ccc58262d910a52dfe01a/verification/trend_budget_20261106/REPORT.md)
 5. **Selection** nominates at most one complete latest candidate against `best.pt` using recorded matching panels; final evaluation freezes `selected.pt` before touching holdout maps and reports 30 blocks with ≥12 distinct families.
 
+The paired Lite duel PPO recipe uses Adam at 5e-5, 20% of the batch entropy coefficient and 50% of the historical-action imitation coefficient. Its critic averages the GAE target and the potential-adjusted terminal target on scored trajectories. In an eight-game batch, two fixed-opponent slots use the qualifying frozen BC model when available. Two history-opponent games may each replay one decision from turn two onward when the sampled action is among the two best distinct legal intents and their likelihood ratio is at most two. The same seed and frozen policies replay the prefix, verify the public decision, then play the alternate action through the terminal. Only the original on-policy row carries the outcome pair. A 0.15-weighted logistic ranking loss favors the better official outcome in proportion to its point difference. Equal outcomes contribute zero.
+
+New runs default to stock. In a single-seed pilot with an 80-training-start allowance per arm and 48 held-out games per policy, paired PPO scored 23.61%, stock 31.25% and the common v38 initializer 38.89%. The paired-minus-stock difference was −7.64 percentage points (paired 95% interval −24.31 to +8.33). [Six-change pilot](../verification/duel_paired_pilot_20261129/REPORT.md)
+
 The standard duel PPO rollout uses 50% Arena2. On three held-out synthetic Lite maps, a 20% Arena2 recipe scored 1.42 percentage points below stock at 1,080 training games per cell (paired 95% interval −8.15 to +5.37). The final weights under identical budget ceilings scored 5.86 points below stock (−13.15 to +1.48). The 20% recipe completed 18.7% fewer training games. [Map-exposure experiment](../verification/ppo_map_final_20261129/REPORT.md)
 
 Use qualified BC v38 to measure duel PPO gains over initialization and contemporaneous standard PPO to measure recipe changes. Frozen 083 is a historical comparator. On the shared independent maps it scored 2.41 percentage points above v38 and 1.48 points below final standard PPO. Both paired 95% intervals include zero. [Frozen 083 assessment](../verification/ppo_083_reference_20261129/REPORT.md)
@@ -266,7 +270,7 @@ The bounded runner requires a new successful PPO batch before and after restarti
 | BC validation records | 1024 / 4096 |
 | BC accuracy floors | all 0.40, recruit 0.60, move 0.35, attack 0.35 |
 | epochs / minibatch / micro | 4 / 256 / min(256, 32 CPU or 64 CUDA) |
-| BC learning rate / PPO learning rate | 3e-4 / 1e-4 |
+| BC learning rate / PPO learning rate | 3e-4 / 1e-4 (5e-5 for paired Lite duel) |
 | PPO clip / value / entropy / BC aux / grad clip | 0.2 / 0.5 / 0.01 / 0.10 / 0.5 |
 | PPO auxiliary target | `historical_action`; optional `frozen_bc_kl` on a new run |
 | PPO GAE λ | 0.95 by default; new runs freeze `config.gae_lambda` |

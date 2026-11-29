@@ -25,6 +25,7 @@ from .train import checkpoint, restore_rng, train, imitation_quality
 from .updates import rollout_identity
 from .selection import validate_frozen_selection
 from .bc_anchor import ensure_anchor, restore_anchor, target_mode
+from .duel_ppo import active as paired_duel, configure_rollouts, update_settings
 from .rewards import RewardConfig
 from .tasks import TASK_ID, TASK_TURNS, LEGACY_TASK, reward_config, validate_run
 
@@ -83,12 +84,14 @@ def default_config(device='cuda', *, engine=None):
         bc_accuracy=dict(all=.4,recruit=.6,move=.35,attack=.35),shaping_weight=None,gae_lambda=RewardConfig.gae_lambda,
         rollout_games=4,task_id=TASK_ID,training_max_turns=TASK_TURNS,minibatch=256,bc_records=2048 if device=='cpu' else 8192,
         bc_validation_records=1024 if device=='cpu' else 4096,epochs=4,learning_rate=3e-4,
-        trainer_memory_gb=6.,ppo_aux_target='historical_action',
+        trainer_memory_gb=6.,ppo_aux_target='historical_action',duel_ppo_recipe='stock',
         human_data=str(ROOT/'data/datasets/human'))
 
 
 def validate_config(config):
     target_mode(config)
+    if config.get('duel_ppo_recipe','stock') not in ('stock','paired'):
+        raise ValueError('unknown duel PPO recipe')
     reward_config(gae_lambda=config.get('gae_lambda', RewardConfig.gae_lambda))
     floors=dict(trend=3,promotion=12,final=12,gate=12)
     if set(config.get('min_distinct',{}))!=set(floors) or any(
@@ -428,12 +431,16 @@ class FormatExperiment:
             self.state['pending_train']['cursor']=cursor
             if cursor['updates']%50==0: self.save()
         frozen=pending.get('reward_config',self.controller.freeze())
+        use_pairs=method=='ppo' and paired_duel(self.config,self.fmt)
+        lr,entropy,bc_aux=update_settings(use_pairs,frozen,target_mode(self.config))
         if method=='ppo':
-            for group in self.optimizer.param_groups: group['lr']=1e-4
+            for group in self.optimizer.param_groups: group['lr']=lr
         control=self.identity() if method=='ppo' else {}
         rehearsal_exclude=dict(impl=control.get('teacher'),sha256=control.get('teacher_source_sha256')) if method=='ppo' else None
         metrics=train(self.model,self.optimizer,rows,method,epochs=self.config['epochs'],minibatch=self.config['minibatch'],
-            deadline=self.update_deadline(),progress=pending['cursor'],on_step=progress,bc_records=bc,entropy=frozen['entropy'],bc_aux=frozen['bc_aux'],plan_seed=int(self.config['seed']),
+            deadline=self.update_deadline(),progress=pending['cursor'],on_step=progress,bc_records=bc,
+            entropy=entropy,bc_aux=bc_aux,
+            plan_seed=int(self.config['seed']),paired_duel=use_pairs,
             rehearsal_exclude=rehearsal_exclude,allow_policy_rehearsal=method=='ppo',
             ppo_aux_target=target_mode(self.config),bc_anchor=anchor)
         if metrics.get('cursor') is not None: pending['cursor']=metrics['cursor']
@@ -636,12 +643,24 @@ class FormatExperiment:
                 current=self.ensure_export(self.model,f'v{version:06}-greedy',f'SnapV{version:06}',version=f'v{version}')
                 jobs=rollout_jobs(self.directory,sample,self.state['snapshots'] or [current],self.fixed,self.support,f'v{version}',
                     index,self.config['seed'],self.update_deadline(),self.exe,self.config['rollout_games'],current=current,formats=[self.fmt])
+                if paired_duel(self.config,self.fmt):
+                    opponent=None
+                    if self.state.get('frozen_bc_anchor') or (self.state['effective'] and (self.directory/'last_bc.pt').is_file()):
+                        anchor=ensure_anchor(self,opponent=True)
+                        if not hasattr(self,'_bc_opponent'):
+                            self._bc_opponent=self.ensure_export(anchor,'paired-bc','PairedBC',mode='greedy')
+                        opponent=self._bc_opponent
+                    configure_rollouts(jobs,opponent,index)
                 for job in jobs: job['learning']['dagger_teacher']=self.teachers[0]
             jobs,results=self.execute(jobs,f'{method}-batch-{index:06}')
             if any(r['status']=='infrastructure_error' for r in results): raise RuntimeError('sampling failed; inspect jobs.jsonl')
             successful={r['id'] for r in results if r['status']=='complete' and not r.get('result',{}).get('faults') and r.get('training_eligible',True)}
             paths=[j['shard'] for j in jobs if j['id'] in successful]
             self.state['counters']['environment_games']+=len(successful);self.state['counters']['collection_batches']+=1
+            replays=sum('paired_rank' in r for r in results)
+            if replays:
+                self.state['counters']['environment_games']+=replays
+                self.state['counters']['rank_replays']=self.state['counters'].get('rank_replays',0)+replays
             self.state['control_metrics']=dict(partition='train',new_games=len(successful),faulted_games=0)
             for path in paths:
                 dagger=Path(path).with_name(Path(path).name.replace('.jsonl.gz','.dagger.jsonl.gz'))

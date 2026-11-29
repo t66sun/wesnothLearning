@@ -59,7 +59,7 @@ class FrozenPolicies:
             text=config.read_text(encoding='utf-8') if config.exists() else ''
             self.modes[side]='["mode"]="sample"' in text or '["mode"] = "sample"' in text
 
-    def choose(self,row,side,bootstrap=False):
+    def choose(self,row,side,bootstrap=False,*,rank_probe=False):
         import torch
         from .model import batch
         history=self.histories[side];model=self.models[side]
@@ -86,7 +86,11 @@ class FrozenPolicies:
         probabilities=[math.exp(v-scores[best]) for v in scores];total=sum(probabilities);probabilities=[p/total for p in probabilities]
         stochastic=self.modes[side]
         chosen=self.rng[side].choices(range(len(scores)),weights=probabilities,k=1)[0] if stochastic else best
-        return dict(choice=chosen,log_probability=math.log(max(1e-300,probabilities[chosen])),value=float(value[0]))
+        result=dict(choice=chosen,log_probability=math.log(max(1e-300,probabilities[chosen])),value=float(value[0]))
+        if rank_probe:
+            from .duel_ppo import alternative
+            result['alternative']=alternative(scores,row['candidates'],chosen)
+        return result
 
     def needs_memory_write(self,side,turn):
         history=self.histories[side]

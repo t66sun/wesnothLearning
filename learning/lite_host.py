@@ -156,6 +156,13 @@ def play_lite_job(job):
         for side in sorted(learner_sides):
             metric_snapshot(side,'initial')
         query_count={};side_decisions={};query_total=0
+        pair=None
+        forced=job.get('rank_replay')
+        probing=bool(job.get('rank_probe') or forced)
+        if probing and (meta.get('phase')!='ppo' or meta.get('format')!='duel'
+                        or len(learner_sides)!=1 or policies is None or meta.get('map_partition')!='train'
+                        or (forced and job.get('shard'))):
+            raise ValueError('paired actions require a training duel with a single frozen learner')
         while True:
             view = host.adapter.observe(current)
             if view['finished']:
@@ -208,8 +215,18 @@ def play_lite_job(job):
                     # Judge scalars supervise value/reward only. The actor receives
                     # exactly the public common Lua observation and candidates.
                     actor_input = {k: v for k, v in decision.items() if k not in ('reward_raw', 'reward_after', 'teacher_action')}
-                    selected = policies.choose(actor_input,current) if policies else policy(actor_input)
+                    if probing and pair is None and current in learner_sides and decision['turn']>=2:
+                        from .duel_ppo import witness
+                        selected=policies.choose(actor_input,current,rank_probe=True)
+                        if selected['alternative'] is not None:
+                            pair=witness(actor_input,selected)
+                            if forced and pair!=forced:
+                                raise ValueError('paired replay reached a different public action pair')
+                    else:
+                        selected = policies.choose(actor_input,current) if policies else policy(actor_input)
                     choice = int(selected['choice'])
+                    if forced and pair and pair['decision']==decision_count:
+                        choice=pair['other']
                     if not 0 <= choice < len(decision['candidates']):
                         raise ValueError('policy returned an invalid candidate index')
                     action = decision['candidates'][choice]
@@ -270,11 +287,24 @@ def play_lite_job(job):
             bootstraps[str(side)] = dict(side=side, value=value, potential=decision['potential'],
                                          reward_raw=decision['reward_raw'], turn=decision['turn'],
                                          version=job.get('learning', {}).get('version', 'v5-validation'))
-        written = write_shard(job['shard'], job_id, records, result, bootstraps) if job.get('shard') else None
+        evidence = {}
+        label = None
+        if forced and pair!=forced:
+            raise ValueError('paired replay missed its frozen decision')
+        if job.get('rank_probe') and pair and result.get('task_terminal'):
+            from .duel_ppo import preference
+            replay=dict(job,rank_probe=False,rank_replay=pair)
+            replay.pop('shard',None)
+            reply=play_lite_job(replay)
+            if reply['status']!='complete':
+                return reply
+            label=preference(pair,result,reply['result'])
+            evidence['paired_rank']=label
+        written = (write_shard(job['shard'],job_id,records,result,bootstraps,paired_rank=label)
+                   if job.get('shard') else None)
         if dagger and job.get('shard'):
             path=Path(job['shard']);write_shard(path.with_name(path.name.replace('.jsonl.gz','.dagger.jsonl.gz')),job_id,dagger,result,bootstraps)
         coverage = records.coverage
-        evidence = {}
         if keeps_reward_diagnostics(meta):
             evidence['reward_diagnostics'] = summarize_game(records.metric_rows(), result, job, snapshots=metric_snapshots)
         return dict(id=job_id, status='complete', engine='lite', result=result, coverage=coverage, **evidence,

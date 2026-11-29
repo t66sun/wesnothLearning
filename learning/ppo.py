@@ -48,7 +48,7 @@ def _plan_hash(windows, order):
 def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, deadline=float('inf'),
            progress=None, on_step=None, shaping_weight=None, entropy=.01, bc_aux=.1,
            allow_policy_rehearsal=False, plan_seed=0, rehearsal_exclude=None,
-           ppo_aux_target='historical_action', bc_anchor=None):
+           ppo_aux_target='historical_action', bc_anchor=None, paired_duel=False):
     """Run PPO updates over one frozen policy version with BC rehearsal.
 
     Windows are visited once per epoch in a plan derived from ``plan_seed`` and
@@ -75,6 +75,11 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
         raise ValueError('PPO requires same-format BC rehearsal data')
     device = next(model.parameters()).device
     adv, ret = advantages(records, shaping_weight=shaping_weight)
+    if paired_duel:
+        from .duel_ppo import critic_targets
+        if model.format_name!='duel':
+            raise ValueError('paired duel PPO requires a duel model')
+        ret=critic_targets(records,ret)
     adv = torch.tensor(adv, dtype=torch.float32, device=device)
     ret = torch.tensor(ret, dtype=torch.float32, device=device)
     groups = {model.format_name: list(range(len(records)))}
@@ -97,6 +102,7 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
     decisions_seen = start.get('decisions_seen', 0)
     inspected = start.get('inspected_decisions', decisions_seen)
     committed = start.get('committed_decisions', decisions_seen)
+    rank_visits = start.get('rank_visits', 0)
     before = _digest(model)
     cursor = dict(epoch=start.get('epoch', 0), step=start.get('step', 0), plan_version=PLAN_VERSION,
                   plan_seed=plan_seed)
@@ -114,7 +120,8 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
         remaining_visits = planned_visits - committed_visits
         scope = 'deferred' if interrupted else 'batch'
         return dict(updates=updates, loss=loss_sum / max(1, updates), approx_kl=kl,
-                    ppo_aux_target=ppo_aux_target, bc_aux=bc_aux,
+                    ppo_aux_target=ppo_aux_target, bc_aux=bc_aux, entropy=entropy,
+                    paired_duel=paired_duel,rank_visits=rank_visits,
                     rehearsal_sources=rehearsal_sampler.source_identities if rehearsal_sampler else [],
                     rehearsal_rows_excluded=rehearsal_sampler.rows_excluded if rehearsal_sampler else 0,
                     scope=scope, planned_steps=planned_steps, committed_steps=updates,
@@ -131,7 +138,7 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
                     planned_windows=len(windows), planned_targets=len(targets), repeated_targets=repeated,
                     inspected_decisions=inspected, committed_decisions=committed,
                     policy_sha256_before=before, policy_sha256_after=_digest(model),
-                    cursor=dict(cursor,scope=scope,loss_sum=loss_sum,updates=updates,decisions_seen=decisions_seen,
+                    cursor=dict(cursor,scope=scope,loss_sum=loss_sum,updates=updates,decisions_seen=decisions_seen,rank_visits=rank_visits,
                                 inspected_decisions=inspected,committed_decisions=committed))
 
     plan_migrated = progress is not None and progress.get('plan_version', 1) != PLAN_VERSION
@@ -153,6 +160,8 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
             history_cache = {}
             anchor_history_cache = {}
             selected = [windows[index] for index in order[step * sequence_count:(step + 1) * sequence_count]]
+            pairs=sum(1 for window in selected for row in window if (label:=row.get('paired_rank'))
+                      and label['alternate_points']!=label['original_points']) if paired_duel else 0
             total_value = 0.
             inspected_batch = 0
             batch_committed = 0
@@ -196,6 +205,9 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
                     if not torch.isfinite(loss):
                         raise ValueError('nonfinite training loss')
                     weighted = loss * len(rows) / len(window) / len(selected)
+                    if pairs:
+                        from .duel_ppo import rank_loss
+                        weighted=weighted+.15*rank_loss(logits,rows)/pairs
                     weighted.backward()
                     total_value += float(weighted.detach())
                     batch_committed += len(rows)
@@ -216,6 +228,7 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
                               plan_hash=epoch_hash)
                 return result('deadline', interrupted=True)
             optimizer.step()
+            rank_visits += pairs
             committed += batch_committed
             loss_sum += total_value
             updates += 1
@@ -226,6 +239,6 @@ def update(model, optimizer, records, bc_records=None, epochs=4, minibatch=256, 
                 cursor = dict(epoch=epoch, step=step + 1, plan_version=PLAN_VERSION, plan_seed=plan_seed,
                               plan_hash=epoch_hash)
             if on_step:
-                on_step(dict(cursor, loss_sum=loss_sum, updates=updates, decisions_seen=decisions_seen,
+                on_step(dict(cursor, loss_sum=loss_sum, updates=updates, decisions_seen=decisions_seen,rank_visits=rank_visits,
                              inspected_decisions=inspected, committed_decisions=committed))
     return result('completed')

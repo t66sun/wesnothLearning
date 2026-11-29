@@ -169,7 +169,9 @@ set -o pipefail
 
 实验目录必须由程序创建，不要预先 `mkdir "$run_dir"`。日志放在外面的 `runs/logs/`。省略引擎参数即为 lite；需要仅原版时显式传 `--engine native`，原版教师下限默认等于对应赛制总目标。默认不采原版锚点，最终比较也在 lite 内对 Astra；原版棋力评测另行明确执行。`--bc-games` 修改的是三赛制总目标，原版配额由 `native_bc_games` 控制。
 
-获准比较辅助目标时，在新运行命令中加入 `--ppo-aux-target frozen_bc_kl`；`--ppo-aux-target historical_action` 是默认基线。前者在合格 policy/train 复习状态上使用完整合格 BC 端点的冻结动作分布，后者使用历史采样动作。既有 `bc_aux` 系数仍默认 0.1，并逐批冻结。control 排除、候选、采样配额、历史和 PPO 停止规则共用。比较两个目标时不要同时调整系数或奖励。
+新运行可用 `--duel-ppo-recipe paired` 选择 Lite 单挑配对训练，用 `--duel-ppo-recipe stock` 选择标准 PPO。恢复运行时沿用清单中的配方。配对训练每批八局最多启动十局，其中两次重放从训练局面一直走到官方终局。`state.json` 的 `counters.rank_replays` 记录重放数，`environment_games` 包含这些重放。每批 PPO 历史记录实际使用的熵系数、辅助系数和产生非平局分差的标签被用于更新的次数 `rank_visits`。
+
+获准比较辅助目标时，可在新运行命令中加入 `--ppo-aux-target frozen_bc_kl`，在合格 policy/train 复习状态上使用合格 BC 端点的冻结动作分布。默认目标 `historical_action` 使用历史采样动作。两种模式均逐批冻结 `bc_aux`，其初始值为 0.1。配对 Lite 单挑将历史动作的系数减半。两种模式共用对照排除规则、候选、采样配额、历史和 PPO 停止规则。
 
 KL 模式在 PPO 开始前固定 `<format>/frozen_bc.pt`，并将身份写入 `state.json`/完整检查点。移动或恢复运行时须一并保存该文件。同任务的 BC-only 父运行可通过 `--branch-from PARENT` 在两个新目录中分别建立两种模式：复制的起始检查点必须与合格 `last_bc.pt` 一致，分支记录会固定该端点。缺少合格 BC 的强制 PPO 在 KL 模式下报错。旧任务权重只作明确 actor 初始化时，必须先通过新运行 BC 门禁才可成为锚点。模式不能在恢复时改变；`run --resume ... --ppo-aux-target ...` 会报错。禁止用 selected/latest 替换锚点或编辑 manifest 来改变模式。
 
@@ -339,7 +341,7 @@ test -f "$run_dir/manifest.json" || exit 1
 
 worker、设备、赛制、总预算、BC 局数/原版锚点数、模型结构/词表、序列窗口、epochs、学习率、PPO clip 和 `ppo_aux_target` 不是当前 control API 的热更新字段。按用户指令调整新实验配置或实现兼容迁移，并更新架构文档；不能把它们塞入 `control set`，也不能以 resume 附加参数声称已经生效。
 
-特别注意：`learning_rate` 当前用于初始 BC 优化器，进入 PPO 的更新代码会设置 1e-4。若用户要求改变 PPO 学习率，需要修改实际负责该阶段的代码并做最小核验，不能只改初始配置。采样配额同理：`bc_games` 是总有效教师局，`native_bc_games` 是原版目标，`bc_records` 是每次读取的决策上限，三者不能混淆。
+`learning_rate` 初始化 BC 优化器。PPO 更新时，标准配方的学习率为 1e-4，配对 Lite 单挑为 5e-5。`bc_games` 表示有效教师对局总数，`native_bc_games` 指定原版对局配额，`bc_records` 限制每次读取的决策数。
 
 每次变更核对实际生效配置后，记录旧值→新值、用户依据、命令/事件 ID、实际生效批次/版本、后续观察与回退方式。默认比较有效采样吞吐、故障率、BC 分项指标和同引擎/同赛制的验证结果，正式强度仍依据原版评测。
 
