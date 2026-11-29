@@ -1,5 +1,6 @@
 """Recount the matched score panel from its archived scheduler and referee records."""
 from collections import Counter, defaultdict
+from hashlib import sha256
 import json
 from pathlib import Path
 import tarfile
@@ -20,7 +21,10 @@ def recount(archive):
         assert result['task_terminal'] and result['task_id'] == 'official-score-30-v1' and not result['faults']
         assert result['bots'] == job['bots'] and result['factions'] == job['factions']
         seat, = meta['policy_sides']
-        key = (meta['map_sha256'], meta['block'], seat)
+        board = {k: job['map_override'][k] for k in ('width', 'height', 'terrain', 'starts')}
+        digest = sha256(json.dumps(board, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+        assert digest == meta['board_sha256']
+        key = (digest, meta['block'], seat)
         assert meta['role'] not in matched[key]
         matched[key][meta['role']] = (job['seed'], tuple(job['factions']), job['bots'][2 - seat])
         winner = result['winner']
