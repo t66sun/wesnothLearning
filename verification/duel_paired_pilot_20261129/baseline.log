@@ -1,0 +1,17 @@
+F
+======================================================================
+FAIL: test_legacy_manifest_cannot_resume_with_the_new_batch_contract (tests.v5.test_batch_eligibility.BatchEligibilityTests.test_legacy_manifest_cannot_resume_with_the_new_batch_contract)
+----------------------------------------------------------------------
+ValueError: training task differs: use a new official-score-30-v1 run; legacy weights require explicit weights-only initialization
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/tongshu/acceptance/duel-paired-review-20261129-iUHdRA/baseline/tests/v5/test_batch_eligibility.py", line 94, in test_legacy_manifest_cannot_resume_with_the_new_batch_contract
+    with self.assertRaisesRegex(ValueError, 'original frozen sources'):
+AssertionError: "original frozen sources" does not match "training task differs: use a new official-score-30-v1 run; legacy weights require explicit weights-only initialization"
+
+----------------------------------------------------------------------
+Ran 1 test in 0.724s
+
+FAILED (failures=1)

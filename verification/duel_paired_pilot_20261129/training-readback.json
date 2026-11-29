@@ -1,0 +1,35 @@
+{
+  "stock": {
+    "validation_games": 6,
+    "decisions": 7458,
+    "committed_visits": 8804,
+    "positive_margin_changes": 0,
+    "margins": []
+  },
+  "paired": {
+    "validation_games": 6,
+    "decisions": 6733,
+    "committed_visits": 14674,
+    "positive_margin_changes": 3,
+    "margins": [
+      {
+        "game": "rollout-00038-duel-g2",
+        "before": -0.6313996315002441,
+        "after": 1.3423867225646973,
+        "delta": 1.9737863540649414
+      },
+      {
+        "game": "rollout-00038-duel-g6",
+        "before": 0.12846755981445312,
+        "after": 3.5032119750976562,
+        "delta": 3.374744415283203
+      },
+      {
+        "game": "rollout-00045-duel-g6",
+        "before": -0.07190179824829102,
+        "after": 1.0333070755004883,
+        "delta": 1.1052088737487793
+      }
+    ]
+  }
+}
