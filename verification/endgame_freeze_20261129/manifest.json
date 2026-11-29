@@ -1,0 +1,488 @@
+{
+  "usage": "Evaluation only, including all source games",
+  "selection": "For slot k=0..7 on each map, observe Astra actions from turn 6. Freeze at the first nonterminal post-action view showing side 1 (even k) or 2 (odd k) leader at or below [40,40,55,55,70,70,85,85][k]% HP, or the first nonterminal view on turn 24. If victory comes first, advance to the slot's next disjoint source seed. Stop the source at selection.",
+  "continuation": "Play both frozen Astra seats through natural victory, including rounds beyond 30. Record a surviving game after round 200 as unresolved, without adjudication. Resume interrupted work from the identical position and seed. Keep a persistently interrupted pair as unresolved with its reason.",
+  "players": [
+    {
+      "teacher": "gpt6astra",
+      "teacher_profile": "probabilistic_combat_v6",
+      "teacher_source_sha256": "d64e1178c0a8af9b1b10e2626f03e7cb8ed70a5a368d3c38860d40723a903eb5"
+    },
+    {
+      "teacher": "gpt6astra",
+      "teacher_profile": "probabilistic_combat_v6",
+      "teacher_source_sha256": "d64e1178c0a8af9b1b10e2626f03e7cb8ed70a5a368d3c38860d40723a903eb5"
+    }
+  ],
+  "engine": "lite-0.2",
+  "combat": "probabilistic_combat_v6",
+  "rng": "splitmix64-rejection-v1",
+  "restore_check": [
+    {
+      "combat_seed": 456785410,
+      "normalized_sha256": "ae04209a2b99fb486f3c7603bc4bf40f669ca0be43536431fc29d777552df0dd"
+    },
+    {
+      "combat_seed": 883016897,
+      "normalized_sha256": "ae04209a2b99fb486f3c7603bc4bf40f669ca0be43536431fc29d777552df0dd"
+    }
+  ],
+  "positions": [
+    {
+      "position_id": "hamlets-01",
+      "file": "hamlets-01.json.gz",
+      "referee_sha256": "ae04209a2b99fb486f3c7603bc4bf40f669ca0be43536431fc29d777552df0dd",
+      "source_id": "astra-prefix-383000000",
+      "source_seed": 383000000,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Drakes",
+        "Knalgan Alliance"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "hamlets-02",
+      "file": "hamlets-02.json.gz",
+      "referee_sha256": "59cb24265e82fdf74f6e68162b27de856e19644818e8c855b6cdab2d2d42641b",
+      "source_id": "astra-prefix-383000001",
+      "source_seed": 383000001,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Loyalists",
+        "Drakes"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 17,
+      "side_to_move": 1,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "hamlets-03",
+      "file": "hamlets-03.json.gz",
+      "referee_sha256": "2d11a079835716432b0fb517d67cfe425102b51b7967c07e21102eeacce7fb55",
+      "source_id": "astra-prefix-383000002",
+      "source_seed": 383000002,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Drakes",
+        "Northerners"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 19,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "hamlets-04",
+      "file": "hamlets-04.json.gz",
+      "referee_sha256": "c1e624063ce4ea80d910eacc9e5646f7cf35ceeac089650a981b48ee629e0c18",
+      "source_id": "astra-prefix-383000003",
+      "source_seed": 383000003,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Rebels",
+        "Drakes"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "hamlets-05",
+      "file": "hamlets-05.json.gz",
+      "referee_sha256": "c8c4541d168986bf9c407144e40bdf7164b371d8d67ccc5cf1ada0b98f475161",
+      "source_id": "astra-prefix-383000004",
+      "source_seed": 383000004,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Drakes",
+        "Undead"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 15,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "hamlets-06",
+      "file": "hamlets-06.json.gz",
+      "referee_sha256": "cbb69c64b2a2277679d223ac472da7c9401a514bd081238ed638874815411081",
+      "source_id": "astra-prefix-383000005",
+      "source_seed": 383000005,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Loyalists",
+        "Knalgan Alliance"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 19,
+      "side_to_move": 1,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "hamlets-07",
+      "file": "hamlets-07.json.gz",
+      "referee_sha256": "e5dfefa0bb5362654029ee64429b91d081fee0ba2eedf169bb36cb4f69de5a9d",
+      "source_id": "astra-prefix-383000006",
+      "source_seed": 383000006,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Knalgan Alliance",
+        "Northerners"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 15,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "hamlets-08",
+      "file": "hamlets-08.json.gz",
+      "referee_sha256": "310a3e071aadaa2bb7cb33697c7084d52a2b582893df6835c6a8adf917fc94a4",
+      "source_id": "astra-prefix-383000007",
+      "source_seed": 383000007,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Rebels",
+        "Knalgan Alliance"
+      ],
+      "map": "hamlets",
+      "map_sha256": "7326c073cbc8422b279d57039da7f4fd4b73f91b8a1052e7426cbfbc30514b7e",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 10,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-01",
+      "file": "caves_of_the_basilisk-01.json.gz",
+      "referee_sha256": "658bf49771d9d26fec5730a3899bb53e06670d13a0a0d42756f26980cf170181",
+      "source_id": "astra-prefix-383000056",
+      "source_seed": 383000056,
+      "prior_ineligible_starts": 2,
+      "factions": [
+        "Knalgan Alliance",
+        "Undead"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 17,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-02",
+      "file": "caves_of_the_basilisk-02.json.gz",
+      "referee_sha256": "7d60eec6aca360dd02f0d4b5598744cf4ba9a35e19b2647fadd92ad43ca0d27d",
+      "source_id": "astra-prefix-383000009",
+      "source_seed": 383000009,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Northerners",
+        "Loyalists"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-03",
+      "file": "caves_of_the_basilisk-03.json.gz",
+      "referee_sha256": "e1b04e250a81789a25660c0b835886e65c01dcf4d69d7f43251f21ff989b0403",
+      "source_id": "astra-prefix-383000058",
+      "source_seed": 383000058,
+      "prior_ineligible_starts": 2,
+      "factions": [
+        "Loyalists",
+        "Rebels"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-04",
+      "file": "caves_of_the_basilisk-04.json.gz",
+      "referee_sha256": "42d2f63f35fda5fc09fe3a6aff1dbbc1fce15df3fe5d181178a20891ac504fed",
+      "source_id": "astra-prefix-383000011",
+      "source_seed": 383000011,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Undead",
+        "Loyalists"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-05",
+      "file": "caves_of_the_basilisk-05.json.gz",
+      "referee_sha256": "7bfe1a341bbfad09806a6b2564ed37a541cc7be76bcdda07f196c08a80282c84",
+      "source_id": "astra-prefix-383000036",
+      "source_seed": 383000036,
+      "prior_ineligible_starts": 1,
+      "factions": [
+        "Northerners",
+        "Rebels"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 20,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-06",
+      "file": "caves_of_the_basilisk-06.json.gz",
+      "referee_sha256": "704033db90ff106ba273f1b9fed0378b88610c260c7340d77f2028e039311715",
+      "source_id": "astra-prefix-383000013",
+      "source_seed": 383000013,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Undead",
+        "Northerners"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 15,
+      "side_to_move": 1,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-07",
+      "file": "caves_of_the_basilisk-07.json.gz",
+      "referee_sha256": "a58fac2aed78e3aefc24a8a45ebcd9ccff8aabc677439bb53977ef688827cb1f",
+      "source_id": "astra-prefix-383000014",
+      "source_seed": 383000014,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Rebels",
+        "Undead"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 11,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "caves_of_the_basilisk-08",
+      "file": "caves_of_the_basilisk-08.json.gz",
+      "referee_sha256": "5a399c3d1b333307966492df20bac6b276ed779c60b01e05eb09ecde48a2a585",
+      "source_id": "astra-prefix-383000015",
+      "source_seed": 383000015,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Knalgan Alliance",
+        "Drakes"
+      ],
+      "map": "caves_of_the_basilisk",
+      "map_sha256": "eaf9152df3fe7ad5cb9cbdd322d5a03a98961f3ff01dc2a8d9889a939ae9c804",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 15,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "ruined_passage-01",
+      "file": "ruined_passage-01.json.gz",
+      "referee_sha256": "0bfe0663d1e59ed6ad9d53191e417db9ed665eeccde0182e2bac3b4f983800e0",
+      "source_id": "astra-prefix-383000016",
+      "source_seed": 383000016,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Drakes",
+        "Loyalists"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-02",
+      "file": "ruined_passage-02.json.gz",
+      "referee_sha256": "60b5b5da502a82dbf7c924f35b1ec4410ab65773123a73a1d6e899ee3b23d3de",
+      "source_id": "astra-prefix-383000017",
+      "source_seed": 383000017,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Northerners",
+        "Drakes"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-03",
+      "file": "ruined_passage-03.json.gz",
+      "referee_sha256": "a851ca9e7abf04cade8f47c796e5df672e44a8dd381b01ec625eb3274874091f",
+      "source_id": "astra-prefix-383000018",
+      "source_seed": 383000018,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Drakes",
+        "Rebels"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-04",
+      "file": "ruined_passage-04.json.gz",
+      "referee_sha256": "c3aca9e30987c8c990fe6207a71b388ac47293cb6fa61f20d46e29bd2318e00a",
+      "source_id": "astra-prefix-383000067",
+      "source_seed": 383000067,
+      "prior_ineligible_starts": 2,
+      "factions": [
+        "Undead",
+        "Drakes"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-05",
+      "file": "ruined_passage-05.json.gz",
+      "referee_sha256": "c0a3a8f9e2e4b4a7ed6e688edce0f2e674c30438ce6ed87fb77b85a08aa0565e",
+      "source_id": "astra-prefix-383000020",
+      "source_seed": 383000020,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Knalgan Alliance",
+        "Loyalists"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 20,
+      "side_to_move": 2,
+      "reason": "leader_hp"
+    },
+    {
+      "position_id": "ruined_passage-06",
+      "file": "ruined_passage-06.json.gz",
+      "referee_sha256": "5a307511fb44b64ccb4442437413c3fdbd6dd6af927457c4dbf9fa8cece828b6",
+      "source_id": "astra-prefix-383000021",
+      "source_seed": 383000021,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Northerners",
+        "Knalgan Alliance"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-07",
+      "file": "ruined_passage-07.json.gz",
+      "referee_sha256": "5c5e85aed6552764cf9cdcd7cb183b6cd4f81ed93880b502ca18d96a8750bbc0",
+      "source_id": "astra-prefix-383000022",
+      "source_seed": 383000022,
+      "prior_ineligible_starts": 0,
+      "factions": [
+        "Knalgan Alliance",
+        "Rebels"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    },
+    {
+      "position_id": "ruined_passage-08",
+      "file": "ruined_passage-08.json.gz",
+      "referee_sha256": "e254eecc3d1964492716fd46961079dfb8dcbf260bc75bfb34a0bcb7c19a9a3d",
+      "source_id": "astra-prefix-383000119",
+      "source_seed": 383000119,
+      "prior_ineligible_starts": 4,
+      "factions": [
+        "Undead",
+        "Knalgan Alliance"
+      ],
+      "map": "ruined_passage",
+      "map_sha256": "d403316b6800b826b71d1973f43bcd7f12d5599ccfdcd0a62387868aefca5fe0",
+      "rules_sha256": "e6b4f6200b0a8ad58a536b844fff37cfa9e0091bf0a0b702a8982155310f2f17",
+      "experience_modifier": 70,
+      "turn": 24,
+      "side_to_move": 1,
+      "reason": "turn_24"
+    }
+  ]
+}

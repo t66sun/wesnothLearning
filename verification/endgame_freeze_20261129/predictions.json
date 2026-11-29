@@ -1,0 +1,122 @@
+[
+  {
+    "position_id": "hamlets-01",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.9998749
+  },
+  {
+    "position_id": "hamlets-02",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.9977761
+  },
+  {
+    "position_id": "hamlets-03",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.00064597
+  },
+  {
+    "position_id": "hamlets-04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.27077882
+  },
+  {
+    "position_id": "hamlets-05",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 4.754e-05
+  },
+  {
+    "position_id": "hamlets-06",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.99989589
+  },
+  {
+    "position_id": "hamlets-07",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.00183717
+  },
+  {
+    "position_id": "hamlets-08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.64159688
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.000357
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.99916124
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.86430252
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.05311532
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.02315589
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.99449985
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.00952084
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.98696827
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.00080789
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 4.867e-05
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.0010861
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 8.49e-06
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 5.74e-06
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 1.51e-06
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 0.00030462
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "scorer_version": "material-leader-v1",
+    "p_win_side1": 4.871e-05
+  }
+]
