@@ -9,6 +9,8 @@
 当前 lite 战斗/教师 profile 为 `probabilistic_combat_v6`，RNG 为 `splitmix64-rejection-v1`。构建匹配扩展后才能使用。旧 expected_damage_v1/v2、probabilistic_combat_v1/v2/v3/v4/v5 运行须使用原源码/构建；不得重写冻结数据、快照或检查点身份。旧权重须走既有显式初始化/重置优化器流程，并重新验收。
 
 当前编译规则包可按 [`verification/weapon_filters_20261103/REPORT.md`](https://github.com/t66sun/wesnothLearning/blob/83266766dc5fbcc3121ccc58262d910a52dfe01a/verification/weapon_filters_20261103/REPORT.md) 中的步骤从既有不可变捕获生成；使用新输出目录并保留旧包。
+使用 `python -m learning.endgame_score tests/v5/endgame_example.json.gz` 为 Lite 单挑存档评分。示例输出 `{"position_id":"example","scorer_version":"material-leader-v1","p_win_side1":0.53565367}`。输入为 JSON（可用 gzip 压缩），含局面 ID 与 `snapshot` 字段下的完整 Lite 快照。`game.current` 用 1 或 2 表示当前行动方。
+
 ## 1. 接手时先确定任务
 
 先读根目录 `AGENTS.md`，再按任务阅读本文对应章节：

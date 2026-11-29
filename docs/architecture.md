@@ -4,6 +4,8 @@
 
 This file describes only the current implementation. Dated evidence, failed runs and superseded decisions stay in `verification/`; remaining acceptance work is in [TEST.md](TEST.md); operating steps are in [instructions.md](instructions.md).
 
+The offline duel scorer estimates side 1's eventual win probability under Astra self-play. Version `material-leader-v1` values a living unit at its cost times (0.3 + 0.7 × HP fraction), plus 60 × HP fraction for a leader. Each side adds four points per owned village, a quarter of its positive gold and three points for the side to move. The logistic transform uses the side-1 minus side-2 difference divided by 35. Only current referee features enter the formula.
+
 ## 1. Scope and boundaries
 
 The project trains one Wesnoth 1.18.8 policy for three formats: `duel` (2 players), `ffa4` (4 players, individual scoring) and `team2v2` (4 players, teams `[1,2,1,2]`).
