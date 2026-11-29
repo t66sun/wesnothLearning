@@ -1,0 +1,6914 @@
+[
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 456785410,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 883016897,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3896739079,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3334749411,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2247312682,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 16509406,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 356809990,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2613337762,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 470979842,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3507744052,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 905796014,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1900446058,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1124428063,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 437103277,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 2
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2044981989,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3338207744,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 690724135,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2137727687,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2508049983,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3050637839,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1027255902,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1854421648,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3390640111,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 3529594848,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1883996147,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2314707737,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 20
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 4175955757,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 4102524413,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2651073343,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 2374085950,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 298011968,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-01",
+    "combat_seed": 1172759082,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3695222516,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2344092599,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 1065499012,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 20
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2221640590,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3952195833,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2040721255,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 20
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3740685983,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 20
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 1226202295,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 118
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2124997178,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3568680803,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2935078212,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 505899812,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 1729630608,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 20
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 4204256353,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 10501190,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 1251747169,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3062381431,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 905724664,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3257027607,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2977471023,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 82
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3771022849,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3115250275,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2957127991,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 17
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 225469367,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 754264074,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 2298900239,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3817718222,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 19
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3664080954,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3973496081,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3052580003,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3682127144,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 17
+  },
+  {
+    "position_id": "hamlets-02",
+    "combat_seed": 3380009272,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 18
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3797515356,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2729439353,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1868888085,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3321580944,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2700391311,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1983984652,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 235839229,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 912090357,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2581454313,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1180178007,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 4099549138,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 4002111088,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3229455030,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 87214007,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1248679976,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2719208628,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1584089083,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 645571171,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 45
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 260939993,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2309473756,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 674844029,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 4281464509,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3274786855,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2136801859,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1344768233,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 2681770575,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 671026827,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 867896337,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 4041776529,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3473204370,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 1268479173,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-03",
+    "combat_seed": 3538582137,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 23
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1517797645,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 182
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 390397804,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 188
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1040134550,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 53,
+    "actions": 437
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2771919420,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 79
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 149850764,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 142
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 4285146283,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 158
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2207944372,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 127
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2140437572,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 112
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1830641282,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 242
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 32713994,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 108
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1881313279,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 129
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 4045237537,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 37,
+    "actions": 231
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2578024067,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 223
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1162107503,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 51,
+    "actions": 423
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1619189345,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 185
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 3368908392,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 43,
+    "actions": 296
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 971226406,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 48,
+    "actions": 371
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2651459594,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 49,
+    "actions": 400
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 3819931404,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 172
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 3511415490,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 51,
+    "actions": 446
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2366785914,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 101
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 763256730,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 41,
+    "actions": 262
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2439969794,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 37,
+    "actions": 220
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 3779560467,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 185
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1014704335,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 44,
+    "actions": 299
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 978101171,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 227
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 668865774,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 180
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1499391832,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 153
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2909258791,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 49,
+    "actions": 377
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 2909768263,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 158
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1789831476,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 44,
+    "actions": 318
+  },
+  {
+    "position_id": "hamlets-04",
+    "combat_seed": 1967930333,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 162
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 2519045762,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 56
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1718150375,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3109968888,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 4287215392,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1551835544,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 2761392872,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1757838857,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 362546670,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3645675403,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 2
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1504240737,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1173519948,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 219917450,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 4140374415,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 58
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1397244413,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1178138942,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1398001070,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 2
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3348147775,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 2749200401,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 444689567,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3580063026,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 57
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1331490072,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 57
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3877568311,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1881925763,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 747017498,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 2581601430,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 4080749489,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 507897451,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 2
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 3283913200,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 636572782,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 4043176049,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 2
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 820375562,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-05",
+    "combat_seed": 1043488942,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 15,
+    "actions": 3
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3710205514,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 37
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 1037177538,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 59057520,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 993040719,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3171395472,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 21
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 394097443,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 38
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3440523192,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 55
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2478403698,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 41
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 1639143008,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 39
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2518969679,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2007138064,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 54
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 1830253734,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3690251983,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2875222712,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3178969124,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 22
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 1742851892,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 370324481,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2519465663,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 39
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 395434483,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 177210971,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 37
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3571790259,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3089057280,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 39
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 560996442,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 38
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3710105176,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 4106766628,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 4289940082,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2280048618,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 36
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 443894475,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 38
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 1448091532,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 37
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 3398636105,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 39
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 2250671469,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 40
+  },
+  {
+    "position_id": "hamlets-06",
+    "combat_seed": 724735284,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 39
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 498505772,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 28
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1149021526,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 29
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3705709116,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 26
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2303621353,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 26
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 4147273772,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 48
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 739782633,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 29
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3890590617,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 25
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 436098078,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 28
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 249415865,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 25
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1347629043,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 265264706,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 44
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2418070212,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 45
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3533777280,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 46
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1357980368,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 741217374,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 47
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 538735761,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 26
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3671307619,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 47
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 400370263,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 29
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 755440029,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 27
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2352830012,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 26
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 231437578,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 28
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1067010504,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 46
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2450169209,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 28
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3418233741,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 25
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1814747432,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 24
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 1214397262,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 26
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3845818410,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 45
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 4153879700,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 46
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 3298492453,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 29
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2389206809,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 46
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2373068582,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 27
+  },
+  {
+    "position_id": "hamlets-07",
+    "combat_seed": 2303952362,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 28
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 699344600,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 278
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2558471620,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 243
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3951680395,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 498
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2237880762,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 260
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 780648337,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 417
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 301740480,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 292
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3806733824,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 408
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3091938192,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 353
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2453161850,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 423
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 769097267,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 478
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1342720561,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 392
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 124224921,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 323
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3405751221,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 376
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3181691028,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 37,
+    "actions": 517
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1192394834,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 304
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1797294758,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 557
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 350766862,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 471
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1438111722,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 454
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2591268631,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 269
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2302631896,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 44,
+    "actions": 622
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2390500343,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 401
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 562913380,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 366
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 120531978,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 260
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1120659355,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 54,
+    "actions": 759
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2375739778,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 42,
+    "actions": 582
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2396969887,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 447
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 3170522220,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 385
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 4214733227,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 543
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 1245331893,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 533
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 2477688933,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 402
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 4109134397,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 527
+  },
+  {
+    "position_id": "hamlets-08",
+    "combat_seed": 4029855177,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 46,
+    "actions": 661
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 3811954737,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2405148341,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2672208800,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1443233984,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2510414934,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1419868065,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 44
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1720613799,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 4259910074,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 1
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 258226229,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1109535515,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1665074006,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2949688752,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 25
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2816374550,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 2
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2987467886,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1323773141,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 872831415,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 1
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2388294365,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2410292372,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 1
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 3524985659,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 3317373929,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1585703017,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 27
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 3842282046,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 21
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1050456478,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 190876242,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 3446741754,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1222398951,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1606981188,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 1
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 2481288672,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 1714515473,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 25
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 230524235,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 25
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 4162876285,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-01",
+    "combat_seed": 867734843,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 2
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 96628501,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 1474618306,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 903389781,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2276585505,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3983898749,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2631646472,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2912087229,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 78403805,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2853679485,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 910059322,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 1455470792,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2725196881,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 1012541169,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2557614602,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 4179718975,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2458584328,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2902758900,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 7511564,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3833047447,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 126595794,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2512113214,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 1797326469,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3628594380,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3927822905,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3646768767,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2268399743,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 376673167,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 3379591779,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 4187267226,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2532770591,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 2598422283,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-02",
+    "combat_seed": 1029852983,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2747166538,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 150
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2431668716,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 185
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 710315593,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 46,
+    "actions": 492
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1361283295,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 316
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1194499845,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 40,
+    "actions": 319
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2790102741,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 146
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 843777887,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 247
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 265020685,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 34,
+    "actions": 204
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3687732223,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 48,
+    "actions": 488
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3591595333,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 187
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1001197284,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 138
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2917644569,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 41,
+    "actions": 348
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 375298244,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 47,
+    "actions": 539
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2869460627,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 282
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2430613504,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 254
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2148737825,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 148
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1483520233,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 47,
+    "actions": 527
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 290754551,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 54,
+    "actions": 633
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1618265822,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 164
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3881921370,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 41,
+    "actions": 326
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1311203586,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 137
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 647586790,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 37,
+    "actions": 269
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2000452487,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 64,
+    "actions": 817
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3819644875,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 51,
+    "actions": 602
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1941695280,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 43,
+    "actions": 433
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 2017309855,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 322
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 1760109316,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 229
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3858795837,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 301
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3935698286,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 329
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 73262448,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 239
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 344128705,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 41,
+    "actions": 335
+  },
+  {
+    "position_id": "caves_of_the_basilisk-03",
+    "combat_seed": 3377965288,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 46,
+    "actions": 432
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3404016770,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 125
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1607204735,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 341
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 2307263990,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 41,
+    "actions": 365
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3065576785,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 234
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3949519379,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 117
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 322450703,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 194
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 2599603741,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 280
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3181242451,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 167
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1180791936,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 170
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 2827869679,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 89
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1337048457,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 46,
+    "actions": 550
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3824954920,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 124
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3182226385,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 209
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3695621881,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 233
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3734362072,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 187
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 447285014,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 89
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 800545597,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 108
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 2620004578,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 181
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3707995712,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 146
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1702526135,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 191
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1643669526,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 121
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 672266727,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 165
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1919249124,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 33,
+    "actions": 225
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 948147709,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 194
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 3737259840,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 189
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1782145155,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 88
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 2876582552,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 87
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1107912397,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 122
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 536739783,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 137
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1667254848,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 149
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 312811437,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-04",
+    "combat_seed": 1897678735,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 36,
+    "actions": 278
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1985084283,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 99
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 2295079401,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 64
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 2772014516,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 45
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1710863435,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 64
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 731026065,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 237
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1392617421,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3741530290,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 44
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 83905912,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 63
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 2975993404,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3188440070,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 78
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3238785219,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 45
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1186095866,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 261
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 44817533,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 38,
+    "actions": 389
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1422994483,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 32,
+    "actions": 285
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3077356241,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 81
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 386365874,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3101263112,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3984418188,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1688610064,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 100
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 2629570088,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 606396364,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 45
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1852473891,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 44
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 317420360,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 2273098680,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 190
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3274748684,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 35,
+    "actions": 329
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1012737445,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 67
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 788772275,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 1244566962,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 118612255,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 195
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 4195159403,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 46
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 4150471762,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 23,
+    "actions": 67
+  },
+  {
+    "position_id": "caves_of_the_basilisk-05",
+    "combat_seed": 3898496872,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 193
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2190290166,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2538188911,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 81
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2031327256,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 111
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3579241253,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 86
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 941222495,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 85
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3768347909,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 111
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3206778114,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2415679149,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 82
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3726344754,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 81
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2980642139,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 82
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3773094915,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 80
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2441573371,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 83
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 392192726,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1314455009,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 77
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 70956968,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2069201605,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 55
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2045716223,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 82
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2888165970,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 113
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1445594520,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 86
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2979655089,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 86
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2616582904,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 81
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 971322966,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1879717169,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 163
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1987077098,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 83
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1376468693,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1350325384,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 81
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 2627602803,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 84
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 3272199514,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 138
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1588630025,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 55
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 136344339,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 85
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 4143146650,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 19,
+    "actions": 112
+  },
+  {
+    "position_id": "caves_of_the_basilisk-06",
+    "combat_seed": 1087087739,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 137
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1827198832,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2761484586,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2648986924,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2024537813,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 41
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3566723525,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1409116287,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 21
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 4010148096,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 607998506,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 21
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 4175011473,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 42
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3896280275,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2113187588,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1748060435,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 25
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2713971151,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 21
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1551881574,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1702711200,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1674539256,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 44
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 377734165,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 45
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3265409190,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1919636000,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1876711045,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 24
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 538052105,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3620849295,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 41
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2390003364,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 21
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 2681510989,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 22
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1917053028,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1923162008,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1224012395,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3673367884,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 43
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3272076491,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 42
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 482646203,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 46
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 1546312549,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 12,
+    "actions": 23
+  },
+  {
+    "position_id": "caves_of_the_basilisk-07",
+    "combat_seed": 3183950471,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 13,
+    "actions": 41
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 670034190,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 28
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 207470033,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3648291993,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 29
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1918158027,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1291640529,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1334414933,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2263944580,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2002836025,
+    "winner": null,
+    "status": "unresolved",
+    "termination_reason": "turn_limit",
+    "turn": 201,
+    "actions": 637
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 611064128,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3358535633,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 27
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 326517274,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3364944394,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2711030503,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1317422760,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1602186541,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 9
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1850926607,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2649679636,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 4052495437,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 20,
+    "actions": 90
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1708306085,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 29
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3080129514,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1841270328,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3775800128,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 931521168,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2919041624,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 823076228,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3476214571,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 3024497529,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 9
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 1159500042,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 672500914,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 17,
+    "actions": 28
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2681270633,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 18,
+    "actions": 47
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 2733313479,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 10
+  },
+  {
+    "position_id": "caves_of_the_basilisk-08",
+    "combat_seed": 4035958801,
+    "winner": 1,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 16,
+    "actions": 7
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3257263625,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 138
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1113856188,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 703129579,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 114
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3379944496,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 110
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 2621377596,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 171
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3760651117,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 163
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3652250885,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 171
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3990599667,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 135
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3246755419,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 84
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 4094788204,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 81
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 2352944990,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 166
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 2991124419,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 140
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3057000096,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1313034866,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 142
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 2304237936,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 111
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 615179321,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 142
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 565717958,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 114
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 2564087350,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 185
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3258404363,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 137
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 279128471,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 141
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3423437199,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 114
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1015811171,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 162
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 247758178,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 113
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 4223509894,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 160
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1348780894,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 141
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 778071327,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 141
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1516737340,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 113
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3319193785,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 58,
+    "actions": 447
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1468928170,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 85
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 385264931,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 31,
+    "actions": 203
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 3660991919,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 145
+  },
+  {
+    "position_id": "ruined_passage-01",
+    "combat_seed": 1591751478,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 170
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 925497624,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3529659731,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 97
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 4224639321,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 78
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1282642670,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 77
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3390347370,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 97
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2540243548,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3567303469,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 98
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3154370898,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 54
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 771984288,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 57
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 742123325,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 76
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1523304166,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 54
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2581281128,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 102
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 4089897309,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 78
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1409144727,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 116
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2132194234,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 55
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 460980877,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 99
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1226929553,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 81
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1314540909,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 77
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3367519083,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 98
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 832404906,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 58
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 167383673,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 80
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 1280181491,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 54
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 399790645,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 57
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 414576354,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 55
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3910254490,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 99
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 3560685898,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 58
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 366692850,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 102
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 279567424,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 55
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2539834529,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2225711638,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 77
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2387081115,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 76
+  },
+  {
+    "position_id": "ruined_passage-02",
+    "combat_seed": 2314364638,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 100
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3524656053,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 129
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1856006733,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 156
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3430403360,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 139
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 2153228283,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 108
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3022978974,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 131
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 904947124,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 104
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1747232034,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 103
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 140156087,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 134
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1075182651,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 133
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3077837271,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1778937278,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 130
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1177298366,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 131
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3910968622,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 130
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1718308599,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 131
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3963597303,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 130
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 4097764384,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 132
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3954954432,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 140
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 165340884,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3208695374,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 108
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 191863115,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 135
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3035960639,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 133
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 989769219,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 138
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 4257346294,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 138
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 2865535857,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 129
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 2575301976,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 106
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 1857446989,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 129
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 2493330517,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 136
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 849421308,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 165
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 487509294,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 128
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3098940098,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 39,
+    "actions": 250
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 432578264,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 134
+  },
+  {
+    "position_id": "ruined_passage-03",
+    "combat_seed": 3392851129,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 133
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3859487430,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 949423281,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3874170486,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 35
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 1164210157,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 35
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2826277909,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2372440934,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 36
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 1201322839,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 37
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2947453438,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3980098136,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3383344260,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 55
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2256847388,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 106321242,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 4207695190,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 4070953073,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2305889612,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 4059813959,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 37
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 1619246547,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 983696297,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2963601274,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 950870641,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 1557325266,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3994758795,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 289408369,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 36
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3523436362,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2030311043,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2541341899,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 32
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2289679083,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 34
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 2035458550,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 55
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3089693551,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 33
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 938128784,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 35
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 3108634889,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-04",
+    "combat_seed": 4163718248,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 56
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 4215264937,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1734365417,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 115901368,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 26
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3397115849,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 2005607618,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 26
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 2156574093,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 2620338458,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 26
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 4036759952,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3688290853,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 2081481927,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3845292338,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3135849948,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 4183235852,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 978971268,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 51
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3898054000,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 51
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1577745599,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 2927657339,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 26
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1706842495,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 26
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1890537650,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1325592396,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3943547549,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 51
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 311512297,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1669019641,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 895493651,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3670866553,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 1453342573,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 27
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3062484227,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 4020053462,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 24
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3970866066,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 3637853975,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 321303410,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 22,
+    "actions": 51
+  },
+  {
+    "position_id": "ruined_passage-05",
+    "combat_seed": 626943953,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 21,
+    "actions": 25
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 459531600,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 6
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3674568236,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1925986955,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 31
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3382595947,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3924669489,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1879451969,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 695984726,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 6
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2172124528,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2863989068,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 50
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1596738732,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1512556288,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 487312823,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 31
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3641753079,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 31
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3764300246,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2943899126,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 5
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2973862786,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3110715841,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 88
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3695285312,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1350884894,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 31
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 549439619,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 400872954,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 479427295,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 30
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1780960963,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 6
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2544079852,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 105
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2664277802,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 50
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 4189229042,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3408423638,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 29
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 439159726,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 30
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3278616914,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 2222103645,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 6
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 3491623980,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 24,
+    "actions": 6
+  },
+  {
+    "position_id": "ruined_passage-06",
+    "combat_seed": 1547021952,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 51
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 1408857795,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 185050812,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 107
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 1783580021,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 105
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2309963173,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 126
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 879549998,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 110
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2089167122,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 129
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 4024248355,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 85
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2196958763,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 108
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 1836691509,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 84
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 4002670946,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 198684068,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 107
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 893920548,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 107
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2526611414,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 110
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2926302928,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 87
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2157456036,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 129
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3283052714,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 107
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 1626720688,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 102
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 4176295541,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 103
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3554259351,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 105
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3851437086,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 108
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3082251387,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 83
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 1638452689,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 113
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 430157183,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 124
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2395451588,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 30,
+    "actions": 160
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2935426675,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 132
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3420339372,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 83
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3501003066,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 133
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 2455515243,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 125
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 4131405921,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 106
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3636413287,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 122
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 3538998930,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 133
+  },
+  {
+    "position_id": "ruined_passage-07",
+    "combat_seed": 89729805,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 109
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 1765644247,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 125
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 631671782,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 37
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 912907114,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 130
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2552490200,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 96
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2369400976,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 124
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 3936989080,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 99
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 296997303,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 127
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 3870750066,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 65
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2074424854,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 95
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2040106756,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 91
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2522563804,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 100
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 3427717663,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 38
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2652056870,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 27,
+    "actions": 94
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 963367566,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2014845593,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 132
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 386707286,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 151
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2571650062,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 134
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 3931155327,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 123
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 4294368921,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 124
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 1127712803,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 40
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 1045254899,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 4275068784,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 40
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 3062560145,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 43
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2050522599,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 122
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 153122957,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 29,
+    "actions": 152
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2137386524,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 68
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 4117034334,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 25,
+    "actions": 44
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 177905590,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 118
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 436917851,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 127
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 145893983,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 69
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 2017888874,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 26,
+    "actions": 67
+  },
+  {
+    "position_id": "ruined_passage-08",
+    "combat_seed": 202390820,
+    "winner": 2,
+    "status": "decided",
+    "termination_reason": "victory",
+    "turn": 28,
+    "actions": 127
+  }
+]
