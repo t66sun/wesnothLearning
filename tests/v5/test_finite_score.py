@@ -213,7 +213,7 @@ class FiniteScoreEngineTests(unittest.TestCase):
         catalog = json.loads(path.read_text()) | dict(rules_version='synthetic-v5')
         path.write_text(json.dumps(catalog))
 
-    def run_fixture(self, cap=30, *, sides=2, attack_side=None, dagger=False):
+    def run_fixture(self, cap=30, *, sides=2, attack_side=None, dagger=False, scorer_side=None):
         from learning.lite_host import play_lite_job
         spec = helpers.spec(sides=sides, max_turns=cap)
         spec['units'] = [u for u in spec['units'] if u['leader']]
@@ -234,6 +234,10 @@ class FiniteScoreEngineTests(unittest.TestCase):
                    deadline=time.time()+120, game_family='b',
                    meta=dict(format='team2v2' if sides==4 else 'duel'),
                    shard=str(self.directory/'fixture.jsonl.gz'))
+        if scorer_side:
+            job['learning']['sides'] = {str(scorer_side): {}}
+            job['reward_config']['reward_formula_id'] = 'v5-official-score-scorer-1'
+            job['meta'].update(phase='ppo', seat=scorer_side)
         if dagger: job['learning']['dagger_teacher']=True
         with mock.patch.object(features, 'RULES_PATH', self.rules/'catalog.json'):
             result = play_lite_job(job)
@@ -250,6 +254,40 @@ class FiniteScoreEngineTests(unittest.TestCase):
         self.assertEqual(bootstraps, [])
         self.assertTrue(all(r['value_valid'] and not r['truncated'] for r in rows))
         self.assertTrue(all(abs(r['terminal_reward']+1/3)<1e-12 for r in rows))
+
+    def test_periodic_scorer_rewards_follow_learner_transitions(self):
+        probabilities = {10: .5, 14: .7, 18: .4, 22: .4, 26: .6}
+        for seat, cap, attack in [(1, 30, None), (2, 30, None), (1, 18, None), (1, 30, 1)]:
+            sampled = []
+            def score(game):
+                self.assertEqual(game['current'], 1)
+                sampled.append(game['turn'])
+                return probabilities[game['turn']]
+
+            with self.subTest(seat=seat, cap=cap, attack=attack), mock.patch(
+                    'learning.endgame_score.win_probability', side_effect=score, create=True):
+                result, rows, _, _, _ = self.run_fixture(cap, attack_side=attack, scorer_side=seat)
+                self.assertEqual(sampled, [] if attack else [t for t in probabilities if t <= cap])
+                deltas = []
+                for i, row in enumerate(rows):
+                    stock = dict(row['reward_config'], reward_formula_id=FORMULA_ID)
+                    final = row is rows[-1]
+                    after = row['bootstrap_raw'] if final and row['truncated'] else (
+                        row['reward_after'] if final else rows[i+1]['reward_raw'])
+                    base = transition_reward(row['reward_raw'], after, stock,
+                        terminal=final and not row['truncated'],
+                        terminal_reward=row['terminal_reward'] if final and not row['truncated'] else 0.)
+                    deltas.append(round(row['reward_step'] - base, 8))
+                sign = 1 if seat == 1 else -1
+                updates = [] if attack else [.01, -.015] + ([] if cap == 18 else [.01])
+                expected = [round(sign * d, 8) for d in updates]
+                self.assertEqual([d for d in deltas[:-1] if d], expected)
+                self.assertEqual([round(d, 8) for d in result['scorer_deltas']], expected)
+                if cap == 30:
+                    self.assertAlmostEqual(sum(deltas), 0.)
+                else:
+                    self.assertEqual(deltas[-1], 0.)
+                    self.assertAlmostEqual(rows[-1]['bootstrap_raw']['scorer'], -.005)
 
     def test_real_external_cut_still_queries_and_records_bootstrap(self):
         result, rows, observed, bootstraps, _ = self.run_fixture(cap=29)
