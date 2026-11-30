@@ -235,6 +235,7 @@ class FiniteScoreEngineTests(unittest.TestCase):
                    meta=dict(format='team2v2' if sides==4 else 'duel'),
                    shard=str(self.directory/'fixture.jsonl.gz'))
         if scorer_side:
+            job['id'] = f'scorer-{scorer_side}-{cap}-{attack_side}'
             job['learning']['sides'] = {str(scorer_side): {}}
             job['reward_config']['reward_formula_id'] = 'v5-official-score-scorer-1'
             job['meta'].update(phase='ppo', seat=scorer_side)
