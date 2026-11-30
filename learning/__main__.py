@@ -41,7 +41,7 @@ def parser():
     run.add_argument('--bc-records',type=int,help='轮换教师训练样本池容量（CPU 默认 2048，CUDA 默认 8192）')
     run.add_argument('--bc-validation-records',type=int,help='固定验证样本池容量（CPU 默认 1024，CUDA 默认 4096）')
     run.add_argument('--training-max-turns',type=int,help='新有限计分任务固定为 30，教师/DAgger/PPO 使用同一终局')
-    run.add_argument('--duel-ppo-recipe',choices=('stock','paired'),help='新 Lite 单挑 PPO 配方')
+    run.add_argument('--duel-ppo-recipe',choices=('stock','paired','scorer'),help='新 Lite 单挑 PPO 配方')
     run.add_argument('--shaping-weight',type=float,help='训练潜势差分权重（默认 0.05；设 0 可关闭）')
     phase=commands.add_parser('phase',help='在批次边界切换 BC/PPO/最终评测；停止的实验需随后 resume')
     phase.add_argument('phase',choices=['show','auto','bc','ppo','evaluate'])

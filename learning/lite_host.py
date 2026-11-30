@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .adapters import COMBAT_VERSION, ENGINE_VERSION, LiteAdapter, RNG_VERSION, ROOT
 from .coverage import matching
+from .endgame_score import DuelScorerFeedback, REWARD_FORMULA
 from .rowpack import compact_row
 from .trajectory_buffer import TrajectoryBuffer
 
@@ -138,6 +139,11 @@ def play_lite_job(job):
         current = 1
         learning=job.get('learning',{}).get('sides',{})
         learner_sides=set(map(int,learning)) if learning else set(job.get('learner_sides',[]))
+        feedback = None
+        if config['reward_formula_id'] == REWARD_FORMULA:
+            if meta.get('phase') != 'ppo' or meta.get('format') != 'duel' or len(learner_sides) != 1:
+                raise ValueError('scorer feedback requires a single learner in Lite duel PPO')
+            feedback = DuelScorerFeedback(next(iter(learner_sides)))
         collecting = job.get('learning') or job.get('shard') or learner_sides or keeps_reward_diagnostics(meta)
         score_only_astra = job.get('score_only_astra') and not collecting
         # Trajectories, DAgger and horizon snapshots only consume learner seats.
@@ -172,6 +178,8 @@ def play_lite_job(job):
                 return dict(id=job_id, status='budget_interrupted', engine='lite')
             if decision_count >= job.get('max_decisions', 100000):
                 raise RuntimeError('lite decision budget exhausted; no progress/teacher loop must be diagnosed')
+            if feedback:
+                feedback.observe(host, view['turn'], current)
             decision_count += 1
             teacher=is_astra(bots[current-1]) if policies else False
             if score_only_astra and teacher and current not in learner_sides:
@@ -242,6 +250,9 @@ def play_lite_job(job):
                     if outcome.get('memory_write'): decision['memory_write']=dict(outcome['memory_write'],turn=decision['turn'])
                 if policies and not teacher: policies.commit(current,decision,outcome)
                 if current in learner_sides:
+                    if feedback:
+                        feedback.record(decision['reward_raw'])
+                        decision['reward_after']['scorer'] = feedback.potential
                     decision = compact_row(decision)
                     records.append(decision)
                     if not teacher and job.get('learning',{}).get('dagger_teacher'):
@@ -284,10 +295,12 @@ def play_lite_job(job):
             decision = host.decision(side, teacher=False)
             actor_input = {k: v for k, v in decision.items() if k not in ('reward_raw', 'reward_after', 'teacher_action')}
             value = policies.choose(actor_input, side, bootstrap=True) if policies else float(bootstrap_policy(actor_input))
+            if feedback:
+                feedback.record(decision['reward_raw'])
             bootstraps[str(side)] = dict(side=side, value=value, potential=decision['potential'],
                                          reward_raw=decision['reward_raw'], turn=decision['turn'],
                                          version=job.get('learning', {}).get('version', 'v5-validation'))
-        evidence = {}
+        evidence = dict(scorer_deltas=feedback.deltas) if feedback else {}
         label = None
         if forced and pair!=forced:
             raise ValueError('paired replay missed its frozen decision')

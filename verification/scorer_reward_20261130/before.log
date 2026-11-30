@@ -1,0 +1,61 @@
+FFFF
+======================================================================
+FAIL: test_periodic_scorer_rewards_follow_learner_transitions (tests.v5.test_finite_score.FiniteScoreEngineTests.test_periodic_scorer_rewards_follow_learner_transitions) (seat=1, cap=30, attack=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 269, in test_periodic_scorer_rewards_follow_learner_transitions
+    result, rows, _, _, _ = self.run_fixture(cap, attack_side=attack, scorer_side=seat)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 244, in run_fixture
+    self.assertEqual(result['status'], 'complete', result)
+AssertionError: 'infrastructure_error' != 'complete'
+- infrastructure_error
++ complete
+ : {'id': 'fixture', 'status': 'infrastructure_error', 'engine': 'lite', 'error': 'unsupported reward formula'}
+
+======================================================================
+FAIL: test_periodic_scorer_rewards_follow_learner_transitions (tests.v5.test_finite_score.FiniteScoreEngineTests.test_periodic_scorer_rewards_follow_learner_transitions) (seat=2, cap=30, attack=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 269, in test_periodic_scorer_rewards_follow_learner_transitions
+    result, rows, _, _, _ = self.run_fixture(cap, attack_side=attack, scorer_side=seat)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 244, in run_fixture
+    self.assertEqual(result['status'], 'complete', result)
+AssertionError: 'infrastructure_error' != 'complete'
+- infrastructure_error
++ complete
+ : {'id': 'fixture', 'status': 'infrastructure_error', 'engine': 'lite', 'error': 'unsupported reward formula'}
+
+======================================================================
+FAIL: test_periodic_scorer_rewards_follow_learner_transitions (tests.v5.test_finite_score.FiniteScoreEngineTests.test_periodic_scorer_rewards_follow_learner_transitions) (seat=1, cap=18, attack=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 269, in test_periodic_scorer_rewards_follow_learner_transitions
+    result, rows, _, _, _ = self.run_fixture(cap, attack_side=attack, scorer_side=seat)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 244, in run_fixture
+    self.assertEqual(result['status'], 'complete', result)
+AssertionError: 'infrastructure_error' != 'complete'
+- infrastructure_error
++ complete
+ : {'id': 'fixture', 'status': 'infrastructure_error', 'engine': 'lite', 'error': 'unsupported reward formula'}
+
+======================================================================
+FAIL: test_periodic_scorer_rewards_follow_learner_transitions (tests.v5.test_finite_score.FiniteScoreEngineTests.test_periodic_scorer_rewards_follow_learner_transitions) (seat=1, cap=30, attack=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 269, in test_periodic_scorer_rewards_follow_learner_transitions
+    result, rows, _, _, _ = self.run_fixture(cap, attack_side=attack, scorer_side=seat)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tongshu/acceptance/scorer-red-20261130/tests/v5/test_finite_score.py", line 244, in run_fixture
+    self.assertEqual(result['status'], 'complete', result)
+AssertionError: 'infrastructure_error' != 'complete'
+- infrastructure_error
++ complete
+ : {'id': 'fixture', 'status': 'infrastructure_error', 'engine': 'lite', 'error': 'unsupported reward formula'}
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+FAILED (failures=4)

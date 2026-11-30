@@ -90,7 +90,7 @@ def default_config(device='cuda', *, engine=None):
 
 def validate_config(config):
     target_mode(config)
-    if config.get('duel_ppo_recipe','stock') not in ('stock','paired'):
+    if config.get('duel_ppo_recipe','stock') not in ('stock','paired','scorer'):
         raise ValueError('unknown duel PPO recipe')
     reward_config(gae_lambda=config.get('gae_lambda', RewardConfig.gae_lambda))
     floors=dict(trend=3,promotion=12,final=12,gate=12)
@@ -319,6 +319,10 @@ class FormatExperiment:
             job.setdefault('engine',self.config['engine'])
             job['rules_dir']=str(resolve_dir(self.config.get('rules_dir')))
             job.setdefault('reward_config',self.controller.freeze())
+            if (self.config.get('duel_ppo_recipe') == 'scorer' and self.fmt == 'duel'
+                    and job['engine'] == 'lite' and job.get('meta', {}).get('phase') == 'ppo'):
+                from .endgame_score import REWARD_FORMULA
+                job['reward_config'] = dict(job['reward_config'], reward_formula_id=REWARD_FORMULA)
             job.setdefault('meta',{})['engine_id']=job['engine']
             if job['engine']=='lite':
                 from .teachers import identity as teacher_identity, lineage as teacher_lineage
