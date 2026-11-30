@@ -88,5 +88,6 @@ def value_target(row):
     target = row.get(terminal_reward_key(row)) or 0.
     if row.get('task_id') == TASK_ID and row.get('value_valid', True):
         raw, config = row['reward_raw'], row['reward_config']
+        target -= raw.get('scorer', 0.)
         target -= config['economy'] * raw['economy'] + config['control'] * raw['control']
     return target

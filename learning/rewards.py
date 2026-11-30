@@ -2,6 +2,7 @@
 from dataclasses import asdict, dataclass
 import heapq
 import math
+from .endgame_score import REWARD_FORMULA as SCORER_FORMULA
 from .tasks import LEGACY_TASK, TASK_ID, FORMULA_ID as SCORE_FORMULA
 
 FORMULA_ID = 'v5-potential-1'
@@ -37,6 +38,8 @@ class RewardConfig:
         if type(self.reward_version) is not int or self.reward_version < 0:
             raise ValueError('invalid reward version')
         formula = {LEGACY_TASK: FORMULA_ID, TASK_ID: SCORE_FORMULA}.get(self.task_id)
+        if self.task_id == TASK_ID and self.reward_formula_id == SCORER_FORMULA:
+            formula = SCORER_FORMULA
         if formula is None or self.reward_formula_id != formula:
             raise ValueError('unsupported reward formula')
         if self.task_id == TASK_ID and (self.gamma != 1. or self.explore != 0.):
@@ -109,6 +112,8 @@ def transition_reward(now, following, config, *, terminal_reward=0., delta_turn=
         if not math.isfinite(a) or not math.isfinite(b):
             raise ValueError('nonfinite reward potential')
         pieces[name] = getattr(config, name) * (discount * b - a)
+    if config.reward_formula_id == SCORER_FORMULA:
+        pieces['scorer'] = (0. if terminal else following['scorer']) - now['scorer']
     before, after = float(now['explored']), float(following['explored'])
     if not all(math.isfinite(v) and 0 <= v <= 1 for v in (before, after)):
         raise ValueError('invalid cumulative exploration')
