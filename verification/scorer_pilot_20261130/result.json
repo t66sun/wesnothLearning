@@ -1,0 +1,47 @@
+{
+  "training": {
+    "arms": {
+      "stock": {
+        "games": 80,
+        "validations": 6,
+        "steps": 55
+      },
+      "scorer": {
+        "games": 80,
+        "validations": 6,
+        "steps": 53
+      }
+    },
+    "games_with_feedback": 26,
+    "nonzero_deltas": 52,
+    "mean_absolute_delta": 0.008276999730769232
+  },
+  "panel": {
+    "arms": {
+      "stock": {
+        "wins": 15,
+        "draws": 4,
+        "losses": 29,
+        "points": 49
+      },
+      "scorer": {
+        "wins": 16,
+        "draws": 5,
+        "losses": 27,
+        "points": 53
+      }
+    },
+    "delta_pp": 2.7777777777777777,
+    "interval95_pp": [
+      -9.722222222222221,
+      16.666666666666668
+    ],
+    "gained": 19,
+    "lost": 15,
+    "net_points_by_map": {
+      "reserve_fords": -2,
+      "reserve_hills": 3,
+      "reserve_woods": 3
+    }
+  }
+}
