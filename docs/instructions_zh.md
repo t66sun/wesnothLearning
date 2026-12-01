@@ -171,9 +171,9 @@ set -o pipefail
 
 实验目录必须由程序创建，不要预先 `mkdir "$run_dir"`。日志放在外面的 `runs/logs/`。省略引擎参数即为 lite；需要仅原版时显式传 `--engine native`，原版教师下限默认等于对应赛制总目标。默认不采原版锚点，最终比较也在 lite 内对 Astra；原版棋力评测另行明确执行。`--bc-games` 修改的是三赛制总目标，原版配额由 `native_bc_games` 控制。
 
-新运行可用 `--duel-ppo-recipe scorer` 启用 Lite 单挑 PPO 的评分反馈。每局 PPO 回执的 `scorer_deltas` 按时间顺序列出学习方实际收到的非零中间增量。
+新建 Lite 单挑 PPO 训练默认使用 `--duel-ppo-recipe scorer`。评分配方下，每局 PPO 回执的 `scorer_deltas` 按时间顺序列出学习方实际收到的非零中间增量。
 
-新运行可用 `--duel-ppo-recipe paired` 选择 Lite 单挑配对训练，用 `--duel-ppo-recipe stock` 选择标准 PPO。恢复运行时沿用清单中的配方。配对训练每批八局最多启动十局，其中两次重放从训练局面一直走到官方终局。`state.json` 的 `counters.rank_replays` 记录重放数，`environment_games` 包含这些重放。每批 PPO 历史记录实际使用的熵系数、辅助系数和产生非平局分差的标签被用于更新的次数 `rank_visits`。
+新运行可用 `--duel-ppo-recipe paired` 选择 Lite 单挑配对训练，用 `--duel-ppo-recipe stock` 选择标准 PPO。恢复运行时沿用清单中的配方；没有配方字段的旧清单沿用 stock。配对训练每批八局最多启动十局，其中两次重放从训练局面一直走到官方终局。`state.json` 的 `counters.rank_replays` 记录重放数，`environment_games` 包含这些重放。每批 PPO 历史记录实际使用的熵系数、辅助系数和产生非平局分差的标签被用于更新的次数 `rank_visits`。
 
 获准比较辅助目标时，可在新运行命令中加入 `--ppo-aux-target frozen_bc_kl`，在合格 policy/train 复习状态上使用合格 BC 端点的冻结动作分布。默认目标 `historical_action` 使用历史采样动作。两种模式均逐批冻结 `bc_aux`，其初始值为 0.1。配对 Lite 单挑将历史动作的系数减半。两种模式共用对照排除规则、候选、采样配额、历史和 PPO 停止规则。
 

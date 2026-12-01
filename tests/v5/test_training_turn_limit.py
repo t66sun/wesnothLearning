@@ -10,6 +10,7 @@ from unittest import mock
 from learning.__main__ import parser, run_config
 from learning.common import sha256, write_json
 from learning.data import split
+from learning.endgame_score import REWARD_FORMULA
 from learning.experiment import FormatExperiment, default_config, validate_config
 from learning.formats import FORMATS, PLAYERS
 from learning.maps import scenario_family
@@ -68,6 +69,8 @@ class TrainingTurnLimitTests(unittest.TestCase):
                     self.assertEqual(json.loads((Path(tmp)/'schedules/training.json').read_text()), scheduled)
                     self.assertEqual(experiment.collector.call_args.args[0], scheduled)
                     for job in scheduled:
+                        self.assertEqual(job['reward_config'].get('reward_formula_id') == REWARD_FORMULA,
+                                         engine == 'lite' and fmt == 'duel' and job['meta']['phase'] == 'ppo')
                         self.assertEqual(job['scenario_family'], scenario_family(job))
                         self.assertNotEqual(job['scenario_family'], scenario_family(job | dict(max_turns=60)))
                         if job.get('training_scenario'):

@@ -71,6 +71,9 @@ class LiteDefaultTests(unittest.TestCase):
         self.assertEqual(config['native_bc_games'], dict.fromkeys(FORMATS, 0))
         self.assertEqual((config['workers'], config['trainer_threads']), (8, 1))
         self.assertEqual(config['hours'], 12.)
+        self.assertEqual(config['duel_ppo_recipe'], 'scorer')
+        stock = run_config(parser().parse_args(['run', '--duel-ppo-recipe', 'stock']))
+        self.assertEqual(stock['duel_ppo_recipe'], 'stock')
         self.assertEqual(config['device'], 'cpu')
         self.assertEqual((config['engine'], config['evaluation_engine']), ('lite', 'lite'))
         override = run_config(parser().parse_args(['run', '--device', 'cuda', '--workers', '6',
@@ -105,6 +108,7 @@ class LiteDefaultTests(unittest.TestCase):
                 workers=4, hours=18., bc_games=dict.fromkeys(FORMATS, 6000),
                 native_bc_games=dict.fromkeys(FORMATS, 0),
                 rules_dir=str((ROOT / 'data/rules/1.18.8-training').resolve()))
+            del frozen['duel_ppo_recipe']  # Pre-recipe manifests used stock.
             from learning.updates import BATCH_CONTRACT
             write_json(run / 'manifest.json', dict(config=frozen, task_id=frozen['task_id'], opponents=[], batch_contract=BATCH_CONTRACT,
                 baseline=dict(path=str(baseline), sha256=sha256(baseline)), source={}))
@@ -115,6 +119,7 @@ class LiteDefaultTests(unittest.TestCase):
             self.assertEqual((requested['workers'], requested['hours']), (2, 1.))
             from learning.coordinator import Experiment
             experiment = Experiment(run, config=requested, resume=True)
+            self.assertNotIn('duel_ppo_recipe', experiment.config)
             self.assertEqual(experiment.config['workers'], 4)
             self.assertEqual(experiment.config['hours'], 18.)
             self.assertEqual(experiment.config['bc_games'], dict.fromkeys(FORMATS, 6000))
