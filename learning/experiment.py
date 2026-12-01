@@ -84,7 +84,7 @@ def default_config(device='cuda', *, engine=None):
         bc_accuracy=dict(all=.4,recruit=.6,move=.35,attack=.35),shaping_weight=None,gae_lambda=RewardConfig.gae_lambda,
         rollout_games=4,task_id=TASK_ID,training_max_turns=TASK_TURNS,minibatch=256,bc_records=2048 if device=='cpu' else 8192,
         bc_validation_records=1024 if device=='cpu' else 4096,epochs=4,learning_rate=3e-4,
-        trainer_memory_gb=6.,ppo_aux_target='historical_action',duel_ppo_recipe='stock',
+        trainer_memory_gb=6.,ppo_aux_target='historical_action',duel_ppo_recipe='scorer' if engine=='lite' else 'stock',
         human_data=str(ROOT/'data/datasets/human'))
 
 
@@ -314,16 +314,17 @@ class FormatExperiment:
         from .rules_catalog import resolve_dir
         for job in jobs:
             job['task_id']=self.config['task_id']
-            if job.get('meta',{}).get('map_partition')=='train':
+            meta = job.setdefault('meta', {})
+            if meta.get('map_partition')=='train':
                 job['max_turns']=self.config['training_max_turns']
             job.setdefault('engine',self.config['engine'])
             job['rules_dir']=str(resolve_dir(self.config.get('rules_dir')))
             job.setdefault('reward_config',self.controller.freeze())
-            if (self.config.get('duel_ppo_recipe') == 'scorer' and self.fmt == 'duel'
-                    and job['engine'] == 'lite' and job.get('meta', {}).get('phase') == 'ppo'):
+            if (self.config.get('duel_ppo_recipe') == 'scorer' and meta.get('format') == 'duel'
+                    and job['engine'] == 'lite' and meta.get('phase') == 'ppo'):
                 from .endgame_score import REWARD_FORMULA
                 job['reward_config'] = dict(job['reward_config'], reward_formula_id=REWARD_FORMULA)
-            job.setdefault('meta',{})['engine_id']=job['engine']
+            meta['engine_id']=job['engine']
             if job['engine']=='lite':
                 from .teachers import identity as teacher_identity, lineage as teacher_lineage
                 job['meta'].update(engine_version=ENGINE_VERSION,rng_version=RNG_VERSION,combat_version=COMBAT_VERSION)
